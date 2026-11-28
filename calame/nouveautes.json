@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 29,
+  "versionName": "0.8.14",
+  "date": "2026-11-28",
+  "notes": "Nouveau PDF vierge depuis l'accueil (nom, pages A4, orientation)",
+  "notes_en": "New blank PDF from the home screen (name, A4 pages, orientation)"
+ },
+ {
   "versionCode": 28,
   "versionName": "0.8.13",
   "date": "2026-11-27",
