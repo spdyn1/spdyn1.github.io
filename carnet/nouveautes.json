@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 177,
+  "versionName": "1.0.77",
+  "date": "2026-11-30",
+  "notes": "Photo en plein écran : balayer passe aux autres photos de la note.",
+  "notes_en": "Full-screen photo: swipe to the note's other photos."
+ },
+ {
   "versionCode": 176,
   "versionName": "1.0.76",
   "date": "2026-11-30",
