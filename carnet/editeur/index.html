@@ -301,13 +301,14 @@ mark { background: var(--mk-jaune); color: var(--mk-texte); border-radius: 2px; 
 #orateur .obar button { padding: 6px 10px; }
 #orateur .obar button.on { background: var(--mauve); color: var(--base); font-weight: 700; box-shadow: 0 0 0 2px var(--mauve), 0 0 10px color-mix(in srgb, var(--mauve) 60%, transparent); }
 #orateur .obar .primary { background: var(--mauve); color: var(--base); font-weight: 600; }
+#orateur .obar .odroite { margin-left: auto; display: flex; align-items: center; gap: 4px; }
 #orateur .obar #oQuitter { margin-left: 22px; }   /* même icône que Présenter dans la barre de la note, juste avant Projeter : un clic pour sortir */
 #orateur .obar #oQuitter.ico { display: inline-flex; align-items: center; padding: 5px 9px; }
 #orateur .obar label { font-size: 14px; display: flex; gap: 4px; align-items: center; margin-left: 6px; }
 #orateur .sep { width: 1px; height: 24px; background: var(--surface1); margin: 0 6px; }
 #orateur .grow { flex: 1; }
 #orateur .obar .otitre { flex-shrink: 1; min-width: 4ch; }
-@media (max-width: 1650px) { #orateur .obar .lib { display: none; } }
+@media (max-width: 2100px) { #orateur .obar .lib { display: none; } }
 @media (max-width: 900px) { #orateur .obar { flex-wrap: wrap; } }
 #orateur .otitre { font-weight: 600; color: var(--mauve); margin: 0 10px; max-width: 30ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 #oPas { min-width: 5ch; text-align: center; font-variant-numeric: tabular-nums; }
@@ -768,7 +769,7 @@ kbd { background: var(--mantle); border: 1px solid var(--surface1); border-radiu
   <div class="btns"><button onclick="this.closest('dialog').close()" data-i="dlg.annuler"></button><button id="remplOk"></button></div></dialog>
 
 <dialog id="helpDlg">
-  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 244 · commit 9739814 · construit le 28/11/2026 15:04">v244 · 28 nov. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
+  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 246 · commit 73cd81f · construit le 30/11/2026 18:25">v246 · 30 nov. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
   <nav id="aideNav"></nav>
   <div id="helpCorps">
   <table class="help">
@@ -7294,8 +7295,10 @@ html.sansCalques img.calque { display: none; }
   <button id="oChrono" data-it="js.pres.chrono">0:00</button>
   <button id="oChronoMarche" data-it="js.pres.chrono.demarrer">▶</button>
   <button id="oChronoZero" data-it="js.pres.chrono.zero">↻</button>
+  <span class="odroite">
   <button id="oQuitter" class="ico on" data-it="js.pres.quitter"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="12.5" rx="2.2"/><path d="M10.2 7.2v5.6l4.6-2.8z" fill="currentColor"/><path d="M8 20.5h8M12 16v4.5"/></svg></button>
   <button id="oProjeter" class="primary"></button>
+  </span>
 </div>
 <div class="ofiltre" hidden></div>
 <div class="oetat"></div>
