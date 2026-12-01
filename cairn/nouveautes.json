@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 40,
+  "versionName": "0.8.10",
+  "date": "2026-12-01",
+  "notes": "Carte note : balises affichées avec la police de Carnet",
+  "notes_en": "Note card: Carnet tag font"
+ },
+ {
   "versionCode": 39,
   "versionName": "0.8.9",
   "date": "2026-11-27",
