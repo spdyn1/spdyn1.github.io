@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 30,
+  "versionName": "0.8.15",
+  "date": "2026-12-03",
+  "notes": "Nouvelle marque « Cercle » (menu Texte, à côté de la coche et de la croix) pour entourer le numéro de la bonne réponse d'un QCM.",
+  "notes_en": "New “Circle” mark (Text menu, next to the check mark and cross) to circle the number of the right answer in a multiple-choice quiz."
+ },
+ {
   "versionCode": 29,
   "versionName": "0.8.14",
   "date": "2026-11-28",
