@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 35,
+  "versionName": "0.8.20",
+  "date": "2026-12-03",
+  "notes": "Aide et cahier à jour pour les cercles de QCM ; loupe placée hors de la barre du haut.",
+  "notes_en": "Help and spec updated for quiz circles; magnifier kept clear of the top bar."
+ },
+ {
   "versionCode": 33,
   "versionName": "0.8.18",
   "date": "2026-12-03",
