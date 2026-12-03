@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 42,
+  "versionName": "0.8.12",
+  "date": "2026-12-03",
+  "notes": "Nouveau réglage « Filtre lumière bleue (système) » (Affichage) : ouvre directement le Confort visuel, l'Éclairage nocturne ou l'écran Affichage de ton téléphone, pour teinter aussi la barre d'état et les boutons de navigation le soir.",
+  "notes_en": "New setting “Blue-light filter (system)” (Display): opens your phone's Eye comfort shield, Night Light or Display screen directly, to tint the status bar and navigation buttons in the evening too."
+ },
+ {
   "versionCode": 41,
   "versionName": "0.8.11",
   "date": "2026-12-03",
