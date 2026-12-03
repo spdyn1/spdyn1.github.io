@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 45,
+  "versionName": "0.8.30",
+  "date": "2026-12-03",
+  "notes": "Entourer les réponses d'un QCM : cercle, ovale, carré, rectangle ou forme libre, ajustement avec loupe, forme et taille retenues ; barres stables, défilement à deux doigts en dessin.",
+  "notes_en": "Outline quiz answers: circle, oval, square, rectangle or free shape, adjust with a magnifier, shape and size remembered; steady bars, two-finger scrolling while drawing."
+ },
+ {
   "versionCode": 35,
   "versionName": "0.8.20",
   "date": "2026-12-03",
