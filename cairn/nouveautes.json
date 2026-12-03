@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 41,
+  "versionName": "0.8.11",
+  "date": "2026-12-03",
+  "notes": "Barre Cairn le soir (la barre d'Android le jour, celle de Cairn après le coucher du soleil) ; la barre Cairn montre aussi le Bluetooth connecté, le vibreur ou silencieux, le partage de connexion, le NFC et la rotation automatique.",
+  "notes_en": "Cairn bar in the evening (Android's bar by day, Cairn's after sunset); the Cairn bar now also shows Bluetooth connected, vibrate or silent, hotspot, NFC and auto-rotate."
+ },
+ {
   "versionCode": 40,
   "versionName": "0.8.10",
   "date": "2026-12-01",
