@@ -780,7 +780,7 @@ kbd { background: var(--mantle); border: 1px solid var(--surface1); border-radiu
   <div class="btns"><button onclick="this.closest('dialog').close()" data-i="dlg.annuler"></button><button id="remplOk"></button></div></dialog>
 
 <dialog id="helpDlg">
-  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 261 · commit 8403a6c · construit le 04/12/2026 22:38">v261 · 4 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
+  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 262 · commit 22f16e5 · construit le 04/12/2026 22:49">v262 · 4 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
   <nav id="aideNav"></nav>
   <div id="helpCorps">
   <table class="help">
@@ -5227,6 +5227,9 @@ async function importJwpub(file, zip) {
       if (e.document == null) { const d = { id: "p" + dossiers.length, nom: e.titre || tr("js.sansnom"), parent: pile[e.niveau - 1] ?? null }; dossiers.push(d); pile[e.niveau] = d.id; }
       else docs.push({ id: await pub.uuid("doc/" + e.meps), doc: e.document, meps: e.meps, titre: e.titre, dossier: pile[e.niveau - 1] ?? null });
     }
+    // comme CarnetJW : « NN · titre du sommaire » (numéro de chapitre retiré), pour que la liste, triée par titre, garde l'ordre du livre
+    const larg = Math.max(2, String(docs.length).length);
+    docs.forEach((d, i) => { d.titre = String(i + 1).padStart(larg, "0") + " · " + ((d.titre || "").replace(/^\d+\s*\.\s+/, "").trim() || tr("js.sanstitre")); });
   } catch (e) { pub?.fermer(); return toast(tr("jw.illisible", e?.message ?? e)); }
   if (!docs.length) { pub.fermer(); return toast(tr("jw.vide")); }
   choisirNotes(docs, dossiers, async (choisies, remplacer, dest) => {
@@ -5279,7 +5282,7 @@ async function jwpubEnNotes(pub, choisies, parties, remplacer, dest) {
     const doc = await pub.document(c.doc), blocs = Jwpub.blocs(doc.html, pub.symbole);
     const uids = new Map();
     for (const b of blocs) { b.uid = b.pid != null ? await pub.uuid(`doc/${c.meps}/${b.pid}`) : uuid(); if (b.pid != null) uids.set(b.pid, b.uid); }
-    lus.push({ c, meps: c.meps, blocs, uids, titre: doc.titre || c.titre, dossier: ici.get(c.id)?.dossier ?? await partie(c.dossier) });
+    lus.push({ c, meps: c.meps, blocs, uids, titre: c.titre || doc.titre, dossier: ici.get(c.id)?.dossier ?? await partie(c.dossier) });
   }
   const parMeps = new Map(lus.map(n => [n.meps, n]));
   /** Note visée par un renvoi : importée maintenant, ou déjà ici (paragraphe retrouvé par son identifiant stable). */
