@@ -780,7 +780,7 @@ kbd { background: var(--mantle); border: 1px solid var(--surface1); border-radiu
   <div class="btns"><button onclick="this.closest('dialog').close()" data-i="dlg.annuler"></button><button id="remplOk"></button></div></dialog>
 
 <dialog id="helpDlg">
-  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 259 · commit b43981d · construit le 04/12/2026 11:46">v259 · 4 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
+  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 261 · commit 8403a6c · construit le 04/12/2026 22:38">v261 · 4 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
   <nav id="aideNav"></nav>
   <div id="helpCorps">
   <table class="help">
@@ -3509,7 +3509,7 @@ function renderSideBrut() {
       if (e.shiftKey && ancre) return plageSelection(n);                        // Maj+clic : plage
       if (selection.size) { selection.clear(); renderSide(); }                   // clic simple : fin de la sélection
       ancre = n.uuid;
-      if (n.uuid !== store.current) { store.current = n.uuid; undoStack = []; redoStack = []; render(); renderSide(); save(); }
+      if (n.uuid !== store.current) { store.current = n.uuid; undoStack = []; redoStack = []; render(); renderSide(); save(false); }
     };
     b.oncontextmenu = e => menuNote(e, n, vueListe === "recents");
     if (vueListe === "dossiers") {
@@ -5814,7 +5814,7 @@ function allerA(uuidNote, uidPara, idPara) {
     for (let j = i - 1, niv = a[i].indent; j >= 0 && niv > 0; j--) if (a[j].indent < niv) { a[j].folded = false; niv = a[j].indent; }
     focusId = a[i].id;
   }
-  render(); renderSide(); save();
+  render(); renderSide(); save(false);
   if (i >= 0) { focusPara(a[i].id, "start"); rowTxt(a[i].id)?.scrollIntoView({ block: "center" }); }
 }
 /** Revient d'un cran dans la pile des sauts par lien (Alt+Retour arrière ou bouton ↩). */
@@ -6953,7 +6953,7 @@ const Saut = (() => {
   }
   function aller(n) {
     dlg.close();
-    if (n.uuid !== store.current) { store.current = n.uuid; undoStack = []; redoStack = []; render(); save(); }
+    if (n.uuid !== store.current) { store.current = n.uuid; undoStack = []; redoStack = []; render(); save(false); }
     if ($("#side").classList.contains("cache")) $("#toggleSide").click();
     renderSide(); $("#notes .item.on")?.scrollIntoView({ block: "nearest" });
     const v = visible(); if (v.length) focusPara(v[0].p.id, "start");
