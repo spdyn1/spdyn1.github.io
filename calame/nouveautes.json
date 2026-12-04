@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 46,
+  "versionName": "0.8.31",
+  "date": "2026-12-04",
+  "notes": "Optimiser… (menu ⋮) : réduit la taille d'un PDF (scans, photos) ; profils Léger, Équilibré, Fort ; copie dans Téléchargements",
+  "notes_en": "Optimize… (⋮ menu): shrinks a PDF (scans, photos); Light, Balanced, Strong profiles; copy saved to Downloads"
+ },
+ {
   "versionCode": 45,
   "versionName": "0.8.30",
   "date": "2026-12-03",
