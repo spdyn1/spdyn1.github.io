@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 17,
+  "versionName": "0.3.10",
+  "date": "2026-12-04",
+  "notes": "Compatible Android 9 : Coucou s'installe maintenant sur les anciens téléphones (Galaxy A10…).",
+  "notes_en": "Works on Android 9: Coucou now installs on older phones (Galaxy A10…)."
+ },
+ {
   "versionCode": 16,
   "versionName": "0.3.9",
   "date": "2026-11-24",
