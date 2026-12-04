@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 179,
+  "versionName": "1.0.79",
+  "date": "2026-12-04",
+  "notes": "Import d'une publication entière : notes numérotées dans l'ordre du sommaire (01 · titre).",
+  "notes_en": "Importing a whole publication: notes are numbered in table-of-contents order (01 · title)."
+ },
+ {
   "versionCode": 178,
   "versionName": "1.0.78",
   "date": "2026-12-04",
