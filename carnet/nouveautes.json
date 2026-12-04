@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 180,
+  "versionName": "1.0.80",
+  "date": "2026-12-04",
+  "notes": "Aide : l'import d'une publication entière numérote les notes dans l'ordre du sommaire.",
+  "notes_en": "Help: importing a whole publication numbers the notes in table-of-contents order."
+ },
+ {
   "versionCode": 179,
   "versionName": "1.0.79",
   "date": "2026-12-04",
