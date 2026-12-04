@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 47,
+  "versionName": "0.8.32",
+  "date": "2026-12-04",
+  "notes": "Nouveau : ⋮ > Retirer les bandes… supprime vraiment le texte d'un en-tête ou d'un pied de page sur toutes les pages. ⋮ > Optimiser… réduit la taille des scans et des PDF pleins de photos.",
+  "notes_en": "New: ⋮ > Remove bands… really deletes the text of a header or footer on every page. ⋮ > Optimize… shrinks scans and photo-heavy PDFs."
+ },
+ {
   "versionCode": 46,
   "versionName": "0.8.31",
   "date": "2026-12-04",
