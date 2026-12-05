@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 185,
+  "versionName": "1.0.85",
+  "date": "2026-12-05",
+  "notes": "Tâches répétées 🔁 : une tâche du 31 reste au 31. En février elle passe au 28 et retrouve le 31 en mars (avant, elle restait au 28).",
+  "notes_en": "Repeating tasks 🔁: a task on the 31st stays on the 31st. In February it moves to the 28th, then goes back to the 31st in March (it used to stay on the 28th)."
+ },
+ {
   "versionCode": 184,
   "versionName": "1.0.84",
   "date": "2026-12-05",
