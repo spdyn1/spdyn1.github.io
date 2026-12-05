@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 8,
+  "versionName": "0.3.5",
+  "date": "2026-12-05",
+  "notes": "Retirer un appareil appairé demande maintenant deux confirmations.",
+  "notes_en": "Removing a paired device now asks for confirmation twice."
+ },
+ {
   "versionCode": 7,
   "versionName": "0.3.4",
   "date": "2026-12-05",
