@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 9,
+  "versionName": "0.3.6",
+  "date": "2026-12-05",
+  "notes": "Liste des appareils plus claire (derniers appelés en haut, recherche), bouton Vérifier les mises à jour, bouton Aide, et transfert des appareils vers un nouveau téléphone.",
+  "notes_en": "Clearer device list (most recent on top, search), Check for updates button, Help button, and transfer of devices to a new phone."
+ },
+ {
   "versionCode": 8,
   "versionName": "0.3.5",
   "date": "2026-12-05",
