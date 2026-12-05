@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 181,
+  "versionName": "1.0.81",
+  "date": "2026-12-05",
+  "notes": "Chercher et remplacer : expressions régulières (.*) et boutons ↵ ⇥ pour les retours à la ligne et tabulations. Recherche de notes : « t: mot » cherche dans les titres seulement ; les notes dont le titre contient les mots viennent en premier, puis les autres, de la plus récemment modifiée à la plus ancienne (comme sur l'ordinateur).",
+  "notes_en": "Find and replace: regular expressions (.*) and ↵ ⇥ buttons for line breaks and tabs. Note search: “t: word” searches titles only; notes whose title contains the words come first, then the others, from the most recently modified to the oldest (as on the computer)."
+ },
+ {
   "versionCode": 180,
   "versionName": "1.0.80",
   "date": "2026-12-04",
