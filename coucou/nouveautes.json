@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 18,
+  "versionName": "0.4.0",
+  "date": "2026-12-05",
+  "notes": "Appels sans code : un aidant appairé appelle ce téléphone, un seul toucher pour accepter. Pendant l'aide, un cadre orange, une pastille « … voit ton écran » avec Arrêter, et un rond là où l'aidant touche.",
+  "notes_en": "Calls without a code: a paired helper calls this phone, one tap to accept. During help, an orange frame, a “… sees your screen” badge with Stop, and a dot where the helper touches."
+ },
+ {
   "versionCode": 17,
   "versionName": "0.3.10",
   "date": "2026-12-04",
