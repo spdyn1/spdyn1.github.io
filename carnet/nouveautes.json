@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 186,
+  "versionName": "1.0.86",
+  "date": "2026-12-05",
+  "notes": "Une note envoyée au dossier de synchro garde son dossier : il est recréé sur l'ordinateur au besoin. À l'import, la note se range dans le dossier indiqué par le fichier.",
+  "notes_en": "A note sent to the sync folder keeps its folder: it is recreated on the computer if needed. On import, the note goes into the folder given by the file."
+ },
+ {
   "versionCode": 185,
   "versionName": "1.0.85",
   "date": "2026-12-05",
