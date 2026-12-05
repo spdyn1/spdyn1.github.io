@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 7,
+  "versionName": "0.3.4",
+  "date": "2026-12-05",
+  "notes": "Appeler un téléphone Android aidé, pas seulement un PC : le mot « appareil » remplace « PC ».",
+  "notes_en": "Call a helped Android phone, not only a PC: “device” replaces “PC”."
+ },
+ {
   "versionCode": 6,
   "versionName": "0.3.3",
   "date": "2026-11-26",
