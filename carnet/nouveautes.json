@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 183,
+  "versionName": "1.0.83",
+  "date": "2026-12-05",
+  "notes": "Tâches répétées 🔁 (Planifier → « Répéter tous les ») : passée à 🟩, la tâche repart à sa prochaine échéance. Alerte des échéances à l'ouverture de Carnet, réglable depuis le Suivi (⏰ Alerte…).",
+  "notes_en": "Repeating tasks 🔁 (Schedule → “Repeat every”): once marked 🟩, the task moves on to its next due date. Due date alert when Carnet opens, set from Tracking (⏰ Alert…)."
+ },
+ {
   "versionCode": 182,
   "versionName": "1.0.82",
   "date": "2026-12-05",
