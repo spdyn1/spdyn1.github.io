@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 187,
+  "versionName": "1.0.87",
+  "date": "2026-12-05",
+  "notes": "Partager, Exporter et Envoyer au dossier de synchro depuis une note en cours de modification : la dernière saisie est maintenant toujours dans le fichier.",
+  "notes_en": "Share, Export and Send to the sync folder from a note being edited: the latest typing is now always in the file."
+ },
+ {
   "versionCode": 186,
   "versionName": "1.0.86",
   "date": "2026-12-05",
@@ -201,12 +208,5 @@
   "date": "2026-11-20",
   "notes": "Planning : un clic sur le statut d'une tâche le fait avancer, pastille de statut dans le planning.",
   "notes_en": "Planning: a click on a task's status moves it forward, status dot in the planning."
- },
- {
-  "versionCode": 156,
-  "versionName": "1.0.56",
-  "date": "2026-11-20",
-  "notes": "Export PDF : les liens web sont cliquables.",
-  "notes_en": "PDF export: web links are clickable."
  }
 ]
