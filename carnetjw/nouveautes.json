@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 188,
+  "versionName": "1.0.88",
+  "date": "2026-12-06",
+  "notes": "Accueil : une sélection de notes peut être envoyée au dossier de synchro, un fichier par note. Sauvegarde complète nommée date-backup_appareil.",
+  "notes_en": "Home: a selection of notes can be sent to the sync folder, one file per note. Full backup named date-backup_device."
+ },
+ {
   "versionCode": 187,
   "versionName": "1.0.87",
   "date": "2026-12-05",
@@ -201,12 +208,5 @@
   "date": "2026-11-20",
   "notes": "Mise à jour : avis plus fiable quand une version plus récente vient de sortir, textes de mise à jour harmonisés.",
   "notes_en": "Update: more reliable notice when a newer version has just come out, unified update texts."
- },
- {
-  "versionCode": 157,
-  "versionName": "1.0.57",
-  "date": "2026-11-20",
-  "notes": "Planning : un clic sur le statut d'une tâche le fait avancer, pastille de statut dans le planning.",
-  "notes_en": "Planning: a click on a task's status moves it forward, status dot in the planning."
  }
 ]
