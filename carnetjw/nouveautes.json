@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 189,
+  "versionName": "1.0.89",
+  "date": "2026-12-06",
+  "notes": "Un fichier enregistré dans pCloud garde son nom .carnet (plus de « (1).bin »).",
+  "notes_en": "A file saved to pCloud keeps its .carnet name (no more “(1).bin”)."
+ },
+ {
   "versionCode": 188,
   "versionName": "1.0.88",
   "date": "2026-12-06",
@@ -201,12 +208,5 @@
   "date": "2026-11-21",
   "notes": "Nouveau : rubrique Nouveautés en tête de l'aide (les dernières versions et ce qu'elles apportent).",
   "notes_en": "New: What's new section at the top of the help (the latest versions and what they bring)."
- },
- {
-  "versionCode": 159,
-  "versionName": "1.0.59",
-  "date": "2026-11-20",
-  "notes": "Mise à jour : avis plus fiable quand une version plus récente vient de sortir, textes de mise à jour harmonisés.",
-  "notes_en": "Update: more reliable notice when a newer version has just come out, unified update texts."
  }
 ]
