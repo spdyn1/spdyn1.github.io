@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 16,
+  "versionName": "0.8.3",
+  "date": "2026-12-07",
+  "notes": "Compatible Android 11",
+  "notes_en": "Android 11 compatible"
+ },
+ {
   "versionCode": 15,
   "versionName": "0.8.2",
   "date": "2026-11-23",
