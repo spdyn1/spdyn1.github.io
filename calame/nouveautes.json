@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 48,
+  "versionName": "0.8.33",
+  "date": "2026-12-09",
+  "notes": "Bandes et caches : trace un rectangle sur l'aperçu pour masquer une zone (nom, logo, tampon) ; le texte dessous est supprimé et la zone prend la couleur de la page.",
+  "notes_en": "Bands and masks: draw a rectangle on the preview to mask an area (name, logo, stamp); the text underneath is deleted and the area takes the page colour."
+ },
+ {
   "versionCode": 47,
   "versionName": "0.8.32",
   "date": "2026-12-04",
