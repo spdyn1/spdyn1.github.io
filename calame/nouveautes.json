@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 49,
+  "versionName": "0.8.34",
+  "date": "2026-12-10",
+  "notes": "Copier / coller d'un objet posé sur n'importe quelle page (signatures exclues)",
+  "notes_en": "Copy / paste a placed object onto any page (signatures excluded)"
+ },
+ {
   "versionCode": 48,
   "versionName": "0.8.33",
   "date": "2026-12-09",
