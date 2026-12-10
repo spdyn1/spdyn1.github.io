@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 191,
+  "versionName": "1.0.91",
+  "date": "2026-12-10",
+  "notes": "Accueil : le nombre de paragraphes (§) de chaque note s'affiche sous son titre, comme sur l'ordinateur.",
+  "notes_en": "Home: the number of paragraphs (§) in each note now shows under its title, as on the computer."
+ },
+ {
   "versionCode": 190,
   "versionName": "1.0.90",
   "date": "2026-12-06",
@@ -201,12 +208,5 @@
   "date": "2026-11-22",
   "notes": "Export PDF : nouvelle case « Chemin du dossier sous le titre » pour le retirer du PDF.",
   "notes_en": "PDF export: new “Folder path under the title” checkbox to remove it from the PDF."
- },
- {
-  "versionCode": 161,
-  "versionName": "1.0.61",
-  "date": "2026-11-21",
-  "notes": "Les notes de version et les nouveautés s'affichent aussi en anglais.",
-  "notes_en": "Release notes and what's new are now shown in English too."
  }
 ]
