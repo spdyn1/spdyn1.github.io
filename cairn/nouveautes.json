@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 43,
+  "versionName": "0.8.13",
+  "date": "2026-12-11",
+  "notes": "Pas la bonne appli ? Reviens dans les 15 secondes (Retour ou Home) : la liste des applis est toujours là, telle que tu l'avais laissée, recherche comprise.",
+  "notes_en": "Wrong app? Come back within 15 seconds (Back or Home): the app list is still there, as you left it, search included."
+ },
+ {
   "versionCode": 42,
   "versionName": "0.8.12",
   "date": "2026-12-03",
