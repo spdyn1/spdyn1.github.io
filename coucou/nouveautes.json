@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 21,
+  "versionName": "0.4.3",
+  "date": "2026-12-12",
+  "notes": "Appel d'essai : vérifie sur place que l'écran d'appel s'ouvre tout seul ; en cas d'échec, boutons vers les bons réglages (Xiaomi, Samsung).",
+  "notes_en": "Test call: check on site that the call screen opens on its own; if not, buttons to the right settings (Xiaomi, Samsung)."
+ },
+ {
   "versionCode": 20,
   "versionName": "0.4.2",
   "date": "2026-12-12",
