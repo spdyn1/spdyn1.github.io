@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 10,
+  "versionName": "0.4.2",
+  "date": "2026-12-12",
+  "notes": "Pendant un appel sans code : grand bandeau « Appel de … » avec chrono et bouton « Raccrocher » ; message clair si l'appareil ne peut pas afficher l'appel. Même numéro de version que Coucou.",
+  "notes_en": "During a call without a code: big “calling …” banner with timer and “Hang up” button; clear message when the device cannot show the call. Same version number as Coucou."
+ },
+ {
   "versionCode": 9,
   "versionName": "0.3.6",
   "date": "2026-12-05",
