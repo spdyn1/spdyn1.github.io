@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 20,
+  "versionName": "0.4.2",
+  "date": "2026-12-12",
+  "notes": "Appels sans code : si l'écran d'appel ne peut pas s'ouvrir (Xiaomi…), la notification propose Répondre ou Refuser ; la sonnerie s'arrête au bout d'une minute ; avertissement si les notifications sont coupées.",
+  "notes_en": "Calls without a code: if the call screen cannot open (Xiaomi…), the notification offers Answer or Refuse; ringing stops after one minute; warning when notifications are off."
+ },
+ {
   "versionCode": 19,
   "versionName": "0.4.1",
   "date": "2026-12-05",
