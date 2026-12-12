@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 193,
+  "versionName": "1.0.93",
+  "date": "2026-12-12",
+  "notes": "La jauge ne compte plus en double : seulement les points du bas de l'arbre.",
+  "notes_en": "The progress bar no longer double counts: only the points at the bottom of the tree."
+ },
+ {
   "versionCode": 192,
   "versionName": "1.0.92",
   "date": "2026-12-12",
@@ -201,12 +208,5 @@
   "date": "2026-11-23",
   "notes": "Aide : explication de l'Aide à distance (Coucou) dans les Réglages.",
   "notes_en": "Help: explains Remote help (Coucou) in Settings."
- },
- {
-  "versionCode": 163,
-  "versionName": "1.0.63",
-  "date": "2026-11-22",
-  "notes": "Sélection multiple de paragraphes : cases à cocher, retrait, couleur, copie, PDF et suppression en un geste.",
-  "notes_en": "Multi-select paragraphs: checkboxes, indent, colour, copy, PDF and delete in one go."
  }
 ]
