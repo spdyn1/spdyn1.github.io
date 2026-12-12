@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 192,
+  "versionName": "1.0.92",
+  "date": "2026-12-12",
+  "notes": "Chaque point affiche l'état résumé de ses sous-points (ex. 🟧 3/5), et ⚠ s'il est marqué 🟩 trop tôt.",
+  "notes_en": "Each point shows the summary status of its sub-points (e.g. 🟧 3/5), and ⚠ if it is marked 🟩 too early."
+ },
+ {
   "versionCode": 191,
   "versionName": "1.0.91",
   "date": "2026-12-10",
@@ -201,12 +208,5 @@
   "date": "2026-11-22",
   "notes": "Sélection multiple de paragraphes : cases à cocher, retrait, couleur, copie, PDF et suppression en un geste.",
   "notes_en": "Multi-select paragraphs: checkboxes, indent, colour, copy, PDF and delete in one go."
- },
- {
-  "versionCode": 162,
-  "versionName": "1.0.62",
-  "date": "2026-11-22",
-  "notes": "Export PDF : nouvelle case « Chemin du dossier sous le titre » pour le retirer du PDF.",
-  "notes_en": "PDF export: new “Folder path under the title” checkbox to remove it from the PDF."
  }
 ]
