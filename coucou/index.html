@@ -13,6 +13,9 @@
   a { color: #89b4fa; }
   [data-l] { display: none; } [data-l].on { display: block; }
   .lang { float: right; } .lang button { background: #313244; color: #cdd6f4; border: 0; border-radius: 8px; padding: 4px 10px; font: inherit; margin-left: 6px; cursor: pointer; }
+  .qr { text-align: center; margin-top: 2.5em; }
+  .qr img { width: 200px; height: 200px; background: #fff; padding: 8px; border-radius: 12px; }
+  .qr p { margin: .3em 0 0; font-family: ui-monospace, monospace; font-size: .85em; word-break: break-all; }
 </style>
 </head>
 <body>
@@ -36,6 +39,7 @@
     <p>Android will ask you to allow installing from this site. After that, the app tells you about each new version.</p>
     <p><a href="https://coucou.legift.fr/guide?lang=en">How does it work?</a></p>
   </div>
+  <div class="qr"><img src="qr.svg" alt="QR code"><p>spdyn1.github.io/coucou/</p></div>
 </main>
 <script>
 const l = (navigator.language || 'en').startsWith('fr') ? 'fr' : 'en';
