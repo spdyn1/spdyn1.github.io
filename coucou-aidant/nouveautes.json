@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 11,
+  "versionName": "0.4.3",
+  "date": "2026-12-12",
+  "notes": "Guide : « Installer chez un proche » (appel d'essai, réglages Xiaomi et Samsung). Même version que Coucou.",
+  "notes_en": "Guide: “Setting up a relative's phone” (test call, Xiaomi and Samsung settings). Same version as Coucou."
+ },
+ {
   "versionCode": 10,
   "versionName": "0.4.2",
   "date": "2026-12-12",
