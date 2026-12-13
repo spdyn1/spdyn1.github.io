@@ -800,7 +800,7 @@ kbd { background: var(--mantle); border: 1px solid var(--surface1); border-radiu
   <div class="btns"><button onclick="this.closest('dialog').close()" data-i="dlg.annuler"></button><button id="remplOk"></button></div></dialog>
 
 <dialog id="helpDlg">
-  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 279 · commit 5c62f5f · construit le 12/12/2026 21:49">v279 · 12 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
+  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 280 · commit 75cf6e6 · construit le 13/12/2026 09:28">v280 · 13 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
   <nav id="aideNav"></nav>
   <div id="helpCorps">
   <table class="help">
@@ -1367,9 +1367,9 @@ const Bible = (() => {
   const HEAD = /([1-3] ?)?(\p{L}+)\.? ?(\d+) ?: ?(\d+)(?: ?[-–] ?(\d+))?/gu;
   const ITEM = /^ ?, ?(\d+)(?: ?[-–] ?(\d+))?/u;
   const CHAPTER = /^ ?; ?(\d+) ?: ?(\d+)(?: ?[-–] ?(\d+))?/u;
+  const HEAD1 = new RegExp(HEAD.source, "u");   // sans g : exec repart du début, réutilisable
   function startsRef(s) {
-    const re = new RegExp(HEAD.source, "u");
-    const m = re.exec(s);
+    const m = HEAD1.exec(s);
     return !!m && m.index === 0 && bookOf(m[1], m[2]) != null;
   }
   /** Références du texte : { start, end, book, chapter, first, last, group } (group = expression d'origine). */
@@ -2420,11 +2420,12 @@ const Planning = (() => {
     return o.length ? "📋 " + o.join(" ") : "";
   }
 
+  const RE_DATES = new RegExp("\\s*(?:📅|🏁)\\uFE0F?\\s*" + DATE, "g");
   /** Texte HTML d'un paragraphe sans ses marqueurs (la fin de ligne est nettoyée). */
   function sansMarqueurs(html) {
     return String(html || "")
       .replace(/\s*📋️?/gu, "")
-      .replace(new RegExp("\\s*(?:📅|🏁)\\uFE0F?\\s*" + DATE, "g"), "")
+      .replace(RE_DATES, "")
       .replace(/\s*⏱️?\s*\d+\s*(?:jours?|j|semaines?|sem|s|mois)(?![\p{L}])/giu, "")
       .replace(/\s*🔁️?\s*\d*\s*(?:jours?|j|semaines?|sem|s|mois|ans?|ann[ée]es?)(?![\p{L}])(?:@\d{1,2})?/giu, "")
       .replace(/\s*👤️?\s*[\p{L}\p{N}_'’-]+/gu, "")
