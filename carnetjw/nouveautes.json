@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 195,
+  "versionName": "1.0.95",
+  "date": "2026-12-13",
+  "notes": "Démonstration livrée avec l'appli : mise à jour automatiquement si tu ne l'as pas modifiée, proposée une fois si tu l'as modifiée, jamais reproposée si tu l'as supprimée. Aide ⋮ → Revoir la démonstration. Démo enrichie (statut consolidé, chercher/remplacer, 🔁, filtres 👤/📅, Privé…).",
+  "notes_en": "Demo shipped with the app: updated automatically if you haven't changed it, offered once if you have, never offered again if you deleted it. Help ⋮ → See the demo again. Richer demo (consolidated status, find/replace, 🔁, 👤/📅 filters, Private…)."
+ },
+ {
   "versionCode": 194,
   "versionName": "1.0.94",
   "date": "2026-12-13",
@@ -201,12 +208,5 @@
   "date": "2026-11-24",
   "notes": "Nouveau : « Suivi du planning » (menu ⋮ de l'accueil) — toutes les tâches datées de toutes tes notes, en retard / dans les 7 jours / plus tard / terminées, avec filtre par personne 👤. Clic = ouvre la note au bon paragraphe.",
   "notes_en": "New: “Schedule tracking” (home ⋮ menu) — every dated task from all your notes, grouped as late / due within 7 days / later / done, with a filter by person 👤. Tap = opens the note at that paragraph."
- },
- {
-  "versionCode": 165,
-  "versionName": "1.0.65",
-  "date": "2026-11-23",
-  "notes": "Dossiers : le nombre total de notes (sous-dossiers compris) s'affiche à côté du nombre de notes directes.",
-  "notes_en": "Folders: the total number of notes (subfolders included) is shown next to the direct note count."
  }
 ]
