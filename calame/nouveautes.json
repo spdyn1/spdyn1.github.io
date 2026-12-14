@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 50,
+  "versionName": "0.8.35",
+  "date": "2026-12-14",
+  "notes": "Menu ✏️ Annoter : tout ce qu'on pose dans un seul menu ; ⬚ Zone : copier ou couper un morceau de page et le recoller net, ou le copier en image ou en texte ; ✂️ Couper un objet",
+  "notes_en": "✏️ Annotate menu: everything you place in one menu; ⬚ Area: copy or cut part of a page and paste it sharp, or copy it as an image or text; ✂️ Cut an object"
+ },
+ {
   "versionCode": 49,
   "versionName": "0.8.34",
   "date": "2026-12-10",
