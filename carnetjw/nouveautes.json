@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 196,
+  "versionName": "1.0.96",
+  "date": "2026-12-14",
+  "notes": "Synchro : quand plusieurs fichiers arrivent du dossier de synchro, « Tout importer » prend d'un coup les notes nouvelles et les mises à jour sans risque ; les notes modifiées des deux côtés restent proposées une par une.",
+  "notes_en": "Sync: when several files arrive in the sync folder, “Import all” takes the new notes and safe updates at once; notes changed on both sides are still offered one by one."
+ },
+ {
   "versionCode": 195,
   "versionName": "1.0.95",
   "date": "2026-12-13",
@@ -201,12 +208,5 @@
   "date": "2026-11-24",
   "notes": "Planning : la balise 📋 est maintenant obligatoire. Un paragraphe n'est une tâche de planning que s'il la porte (« Planifier » la pose tout seul) ; sans elle, 👤 📅 🏁 ⏱ ⛓ sont ignorés — fini les faux « personnes » venues des légendes et des listes. Les anciens paragraphes planifiés sans 📋 doivent être replanifiés (Planifier → OK).",
   "notes_en": "Planning: the 📋 tag is now required. A paragraph is a planning task only if it carries it (“Schedule” adds it for you); without it 👤 📅 🏁 ⏱ ⛓ are ignored — no more fake “people” from legends and lists. Older scheduled paragraphs without 📋 must be rescheduled (Schedule → OK)."
- },
- {
-  "versionCode": 166,
-  "versionName": "1.0.66",
-  "date": "2026-11-24",
-  "notes": "Nouveau : « Suivi du planning » (menu ⋮ de l'accueil) — toutes les tâches datées de toutes tes notes, en retard / dans les 7 jours / plus tard / terminées, avec filtre par personne 👤. Clic = ouvre la note au bon paragraphe.",
-  "notes_en": "New: “Schedule tracking” (home ⋮ menu) — every dated task from all your notes, grouped as late / due within 7 days / later / done, with a filter by person 👤. Tap = opens the note at that paragraph."
  }
 ]
