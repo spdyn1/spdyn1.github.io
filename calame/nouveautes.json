@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 51,
+  "versionName": "0.8.36",
+  "date": "2026-12-14",
+  "notes": "Optimiser : corrige une lenteur extrême sur certains PDF (QR codes, tampons)",
+  "notes_en": "Optimize: fixes an extreme slowdown on some PDFs (QR codes, stamps)"
+ },
+ {
   "versionCode": 50,
   "versionName": "0.8.35",
   "date": "2026-12-14",
