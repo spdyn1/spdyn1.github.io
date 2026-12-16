@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 44,
+  "versionName": "0.8.14",
+  "date": "2026-12-16",
+  "notes": "L'agenda de l'accueil se met à jour tout de suite : au retour sur l'accueil et dès qu'un événement change. L'heure est juste dès le réveil du téléphone.",
+  "notes_en": "The home screen calendar now updates right away: when you come back to the home screen and whenever an event changes. The clock is correct as soon as the phone wakes up."
+ },
+ {
   "versionCode": 43,
   "versionName": "0.8.13",
   "date": "2026-12-11",
