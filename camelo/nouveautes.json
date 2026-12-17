@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 7,
+  "versionName": "0.3.1",
+  "date": "2026-12-17",
+  "notes": "Réglages de la voiture enregistrés dès que tu les changes ; la recherche de mise à jour montre sa réponse",
+  "notes_en": "Car settings saved as soon as you change them; checking for updates now shows its answer"
+ },
+ {
   "versionCode": 6,
   "versionName": "0.3.0",
   "date": "2026-12-17",
