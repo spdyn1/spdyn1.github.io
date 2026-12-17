@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 45,
+  "versionName": "0.8.15",
+  "date": "2026-12-17",
+  "notes": "Paires d'applis : deux applis en écran partagé d'un seul appui (ex. en voiture : Waze en bas, JW Library en haut). Réglages → Système → Ajouter une paire.",
+  "notes_en": "App pairs: two apps in split screen with one tap (e.g. in the car: Waze at the bottom, JW Library on top). Settings → System → Add a pair."
+ },
+ {
   "versionCode": 44,
   "versionName": "0.8.14",
   "date": "2026-12-16",
