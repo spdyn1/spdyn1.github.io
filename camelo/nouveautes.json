@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 8,
+  "versionName": "0.3.2",
+  "date": "2026-12-17",
+  "notes": "Tes 10 derniers lieux proposés dans De / Vers ; alerte claire si l'arrivée manque ; l'écran défile vers l'aide dépliée",
+  "notes_en": "Your last 10 places offered in From / To; clear alert when the destination is missing; the screen scrolls to the opened help"
+ },
+ {
   "versionCode": 7,
   "versionName": "0.3.1",
   "date": "2026-12-17",
