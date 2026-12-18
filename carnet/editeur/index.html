@@ -818,7 +818,7 @@ kbd { background: var(--mantle); border: 1px solid var(--surface1); border-radiu
   <div class="btns"><button onclick="this.closest('dialog').close()" data-i="dlg.annuler"></button><button id="remplOk"></button></div></dialog>
 
 <dialog id="helpDlg">
-  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 284 · commit 6037df5 · construit le 15/12/2026 12:59">v284 · 15 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
+  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 286 · commit eb0ae63 · construit le 18/12/2026 22:00">v286 · 18 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
   <nav id="aideNav"></nav>
   <div id="helpCorps">
   <table class="help">
@@ -3406,7 +3406,14 @@ function choisirDossier(titre, courant, interdits, fait) {
   const ouverts = new Set(ancetres(courant).map(d => d.id).filter(id => id !== courant));      // le dossier actuel est montré
   const chemin = id => ancetres(id).map(d => d.nom || tr("js.sansnom")).join(" › ");
   let minuteur = null;
-  const basculer = id => { ouverts.has(id) ? ouverts.delete(id) : ouverts.add(id); dessiner(); };
+  // Dossier qu'on déplie : on fait défiler pour montrer ses sous-dossiers, le dossier restant visible.
+  const montrer = id => {
+    const l = [...box.querySelectorAll("button.ligne")], i = l.findIndex(b => b.dataset.id === id); if (i < 0) return;
+    let j = i; while (j + 1 < l.length && +l[j + 1].dataset.niv > +l[i].dataset.niv) j++;
+    l[j].scrollIntoView({ block: "nearest" }); l[i].scrollIntoView({ block: "nearest" });
+  };
+  const ouvrir = id => { ouverts.add(id); dessiner(); montrer(id); };
+  const basculer = id => { if (ouverts.has(id)) { ouverts.delete(id); dessiner(); } else ouvrir(id); };
   function ajouter(id, texte, niveau, enfant) {
     const b = document.createElement("button");
     b.className = "ligne" + ((id || null) === (courant || null) ? " on" : "");
@@ -3417,7 +3424,7 @@ function choisirDossier(titre, courant, interdits, fait) {
     b.append(c, document.createTextNode(texte));
     b.onclick = () => { dlg.close(); fait(id || null); };
     if (enfant && !ouverts.has(id) && REGLAGES.depliDossierMs > 0) {
-      b.onmouseenter = () => { clearTimeout(minuteur); minuteur = setTimeout(() => { ouverts.add(id); dessiner(); }, REGLAGES.depliDossierMs); };
+      b.onmouseenter = () => { clearTimeout(minuteur); minuteur = setTimeout(() => { ouverts.add(id); dessiner(); }, REGLAGES.depliDossierMs); };   // sans défilement : il ouvrirait en cascade le dossier passé sous la souris
       b.onmouseleave = () => clearTimeout(minuteur);
     }
     box.appendChild(b);
