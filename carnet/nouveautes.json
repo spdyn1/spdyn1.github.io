@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 201,
+  "versionName": "1.0.101",
+  "date": "2026-12-18",
+  "notes": "Déplacer vers… : déplier un dossier fait défiler jusqu'à ses sous-dossiers, et une flèche signale ce qui est plus bas.",
+  "notes_en": "Move to…: expanding a folder scrolls to its subfolders, and an arrow shows when more is below."
+ },
+ {
   "versionCode": 200,
   "versionName": "1.0.100",
   "date": "2026-12-16",
@@ -201,12 +208,5 @@
   "date": "2026-11-26",
   "notes": "Corbeille : les notes supprimées y restent 30 jours, avec leurs photos (accueil ⋮ → Corbeille). Aide mise à jour.",
   "notes_en": "Trash: deleted notes now stay there for 30 days, with their photos (home ⋮ → Trash). Help updated."
- },
- {
-  "versionCode": 171,
-  "versionName": "1.0.71",
-  "date": "2026-11-25",
-  "notes": "La synchro ne se lance plus pendant que tu es dans une note : elle attend le retour à l'accueil.",
-  "notes_en": "Sync no longer runs while you are inside a note: it waits until you are back on the home screen."
  }
 ]
