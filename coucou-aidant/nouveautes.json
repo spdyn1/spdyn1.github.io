@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 12,
+  "versionName": "0.4.4",
+  "date": "2026-12-18",
+  "notes": "La liste des appareils occupe toute la hauteur de l'écran",
+  "notes_en": "The device list now uses the full screen height"
+ },
+ {
   "versionCode": 11,
   "versionName": "0.4.3",
   "date": "2026-12-12",
