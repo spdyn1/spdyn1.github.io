@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 22,
+  "versionName": "0.4.4",
+  "date": "2026-12-18",
+  "notes": "Numéro de version aligné sur Coucou Aidant",
+  "notes_en": "Version number aligned with Coucou Aidant"
+ },
+ {
   "versionCode": 21,
   "versionName": "0.4.3",
   "date": "2026-12-12",
