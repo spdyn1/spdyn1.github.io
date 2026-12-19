@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 53,
+  "versionName": "0.8.38",
+  "date": "2026-12-19",
+  "notes": "Une zone copiée n'emporte plus que ce qui est dans le cadre : le reste de la page n'est plus copié, même caché.",
+  "notes_en": "A copied area now only takes what is inside the box: the rest of the page is no longer copied, not even hidden."
+ },
+ {
   "versionCode": 52,
   "versionName": "0.8.37",
   "date": "2026-12-19",
