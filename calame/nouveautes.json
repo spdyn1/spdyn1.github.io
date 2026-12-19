@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 54,
+  "versionName": "0.8.39",
+  "date": "2026-12-19",
+  "notes": "Coller une image ou un texte du presse-papiers : ✏️ > Coller du presse-papiers.",
+  "notes_en": "Paste an image or text from the clipboard: ✏️ > Paste from clipboard."
+ },
+ {
   "versionCode": 53,
   "versionName": "0.8.38",
   "date": "2026-12-19",
