@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 52,
+  "versionName": "0.8.37",
+  "date": "2026-12-19",
+  "notes": "Une copie (objet ou zone) se colle aussi dans un autre PDF, et reste gardée même Calame fermé.",
+  "notes_en": "A copy (object or area) can now be pasted into another PDF too, and is kept even after closing Calame."
+ },
+ {
   "versionCode": 51,
   "versionName": "0.8.36",
   "date": "2026-12-14",
