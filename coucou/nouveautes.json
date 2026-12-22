@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 23,
+  "versionName": "0.4.5",
+  "date": "2026-12-22",
+  "notes": "Même numéro de version que Coucou Aidant ; rien ne change dans l'appli.",
+  "notes_en": "Same version number as Coucou Aidant; nothing changes in the app."
+ },
+ {
   "versionCode": 22,
   "versionName": "0.4.4",
   "date": "2026-12-18",
