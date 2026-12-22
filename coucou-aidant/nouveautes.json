@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 14,
+  "versionName": "0.4.6",
+  "date": "2026-12-22",
+  "notes": "Appel vers un PC Windows : si son écran ne peut pas être montré (session verrouillée), Coucou le dit au lieu d'annoncer un refus.",
+  "notes_en": "Calling a Windows PC: when its screen cannot be shown (locked session), Coucou now says so instead of reporting a refusal."
+ },
+ {
   "versionCode": 13,
   "versionName": "0.4.5",
   "date": "2026-12-22",
