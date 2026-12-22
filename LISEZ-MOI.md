@@ -3,6 +3,8 @@
 - `carnet/index.html` : page d'installation de l'appli + liste « À regarder dans le navigateur ».
 - `carnet/Carnet.apk`, `carnet/version.json` : dernière version de l'appli (voir le dépôt carnet).
 - L'éditeur pour l'ordinateur n'est plus publié ici (retiré le 02/11/2026) : il reste privé, dans carnet-desktop.
+- `carnet/confidentialite.html` : page de confidentialité (fr/en) des deux applis, déclarée chez Google pour la synchro : ne pas la déplacer,
+  et la tenir à jour si Carnet contacte un nouveau service.
 - `carnet/pages/` : pages à consulter dans le navigateur ; `carnet/pages.json` en est la liste.
 - `carnet/exemples/` : notes d'exemple de l'appli (menu ⋮ → Notes d'exemple…), une note par `.carnet` ;
   `carnet/exemples.json` en est la liste. Ajouter ou mettre à jour : `./ajouter-exemple note.carnet`

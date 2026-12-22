@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carnet : confidentialité</title>
+<meta name="description" content="Ce que Carnet et CarnetJW font de tes notes et de l'accès à Google Drive.">
+<style>
+  :root {
+    --bg: #eff1f5; --card: #ffffff; --text: #4c4f69; --soft: #6c6f85; --line: #ccd0da;
+    --accent: #8839ef; --accent-text: #ffffff; --ok: #40a02b; --warn-bg: #fef3e2; --phone: #f5f5f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1e1e2e; --card: #181825; --text: #cdd6f4; --soft: #a6adc8; --line: #45475a;
+      --accent: #cba6f7; --accent-text: #11111b; --ok: #a6e3a1; --warn-bg: #313244; --phone: #313244;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 19px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; }
+  header { text-align: center; margin-bottom: 24px; }
+  header h1 { font-size: 2.2rem; margin: 0; }
+  header p { margin: 4px 0 0; color: var(--soft); }
+  section { background: var(--card); border-radius: 20px; padding: 22px 20px; margin-bottom: 20px; border: 1px solid var(--line); }
+  h2 { margin: 0 0 6px; font-size: 1.45rem; }
+  .sub { color: var(--soft); margin: 0 0 16px; }
+  .big {
+    display: block; text-align: center; text-decoration: none; font-weight: 700; font-size: 1.25rem;
+    background: var(--accent); color: var(--accent-text); padding: 18px 16px; border-radius: 16px; margin: 12px 0;
+  }
+  .big:active { transform: scale(0.98); }
+  .note { background: var(--warn-bg); border-radius: 12px; padding: 12px 14px; font-size: 1rem; }
+  ol.steps { list-style: none; padding: 0; margin: 20px 0 0; counter-reset: s; }
+  ol.steps > li { counter-increment: s; margin: 0 0 22px; padding-left: 48px; position: relative; }
+  ol.steps > li::before {
+    content: counter(s); position: absolute; left: 0; top: 0; width: 34px; height: 34px; border-radius: 50%;
+    background: var(--accent); color: var(--accent-text); font-weight: 700; display: grid; place-items: center;
+  }
+  /* imitation simplifiée des fenêtres d'Android */
+  .phone {
+    background: var(--phone); border: 1px solid var(--line); border-radius: 18px; padding: 14px 16px;
+    margin-top: 10px; font-size: 0.95rem;
+  }
+  .phone .btns { display: flex; justify-content: flex-end; gap: 18px; margin-top: 10px; flex-wrap: wrap; }
+  .phone .btns span { color: var(--soft); padding: 4px 6px; }
+  .phone .btns .tap {
+    color: var(--accent); font-weight: 700; border: 3px solid var(--accent); border-radius: 10px;
+    animation: pulse 1.6s ease-in-out infinite;
+  }
+  .switch { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 6px; }
+  .switch i {
+    flex: none; width: 52px; height: 30px; border-radius: 15px; background: var(--accent); position: relative;
+    border: 3px solid var(--accent); animation: pulse 1.6s ease-in-out infinite;
+  }
+  .switch i::after { content: ""; position: absolute; right: 2px; top: 2px; width: 20px; height: 20px; border-radius: 50%; background: var(--accent-text); }
+  @keyframes pulse { 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 30%, transparent); } }
+  @media (prefers-reduced-motion: reduce) { .tap, .switch i { animation: none !important; } }
+  .pages a.big { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+  .pages a.big small { font-weight: 400; font-size: 0.95rem; opacity: 0.85; }
+  .qr { text-align: center; }
+  .qr img { width: 220px; height: 220px; background: #fff; padding: 10px; border-radius: 12px; }
+  .url { font-family: ui-monospace, monospace; word-break: break-all; color: var(--soft); font-size: 0.95rem; }
+  footer { text-align: center; color: var(--soft); font-size: 0.9rem; }
+  .hidden { display: none; }
+  h2 { margin-top: 0; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>🔒 Confidentialité</h1>
+    <p>Applis Carnet et CarnetJW, et leur éditeur pour ordinateur · <a href="#en">English</a></p>
+  </header>
+
+  <section>
+    <h2>L'essentiel</h2>
+    <p>Tes notes sont à toi. L'auteur de Carnet ne les reçoit pas, ne peut pas les lire et n'en garde aucune copie. Il n'y a ni publicité, ni mesure d'audience, ni compte Carnet.</p>
+  </section>
+
+  <section>
+    <h2>Où sont tes notes</h2>
+    <ul>
+      <li>Sur ton appareil.</li>
+      <li>Dans les fichiers de sauvegarde ou le dossier de synchro que tu choisis toi-même.</li>
+      <li>Dans ton propre Google Drive, seulement si tu actives la synchro entre appareils.</li>
+      <li>Si la sauvegarde d'Android est active sur ton téléphone, Android peut copier les données de l'appli dans ton compte Google. Cela se règle dans les paramètres du téléphone.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Synchro par Google Drive</h2>
+    <ul>
+      <li><strong>Accès demandé :</strong> uniquement le dossier caché réservé à Carnet dans ton Google Drive (<code>drive.appdata</code>). Carnet ne peut voir aucun autre de tes fichiers.</li>
+      <li><strong>Ce qui y est mis :</strong> tes notes, leurs dossiers et leurs photos, avec un identifiant tiré au hasard pour chaque appareil.</li>
+      <li><strong>À quoi ça sert :</strong> uniquement à garder tes appareils d'accord entre eux.</li>
+      <li><strong>Trajet :</strong> tes appareils échangent directement avec Google, par une connexion chiffrée. Rien ne passe par un serveur de l'auteur, et rien n'est vendu, partagé ni utilisé pour autre chose.</li>
+      <li><strong>Autorisation :</strong> elle reste sur ton appareil.</li>
+    </ul>
+    <p>L'usage des informations reçues des API Google respecte les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles de Google sur les données des utilisateurs</a>, y compris les exigences d'usage limité.</p>
+  </section>
+
+  <section>
+    <h2>Arrêter et effacer</h2>
+    <ul>
+      <li><strong>Arrêter la synchro :</strong> dans Carnet, ouvre « Synchro entre appareils… ». Tes notes restent sur l'appareil.</li>
+      <li><strong>Effacer la copie du nuage :</strong> sur <a href="https://drive.google.com/drive/settings">Google Drive</a>, Paramètres → Gérer les applications → Carnet → Supprimer les données d'application masquées.</li>
+      <li><strong>Retirer l'accès :</strong> dans les <a href="https://myaccount.google.com/connections">connexions de ton compte Google</a>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Autres connexions</h2>
+    <p>Carnet se connecte aussi à ces sites, qui voient alors ton adresse internet comme pour toute visite. Tes notes ne leur sont pas envoyées.</p>
+    <ul>
+      <li><strong>spdyn1.github.io</strong> : nouvelles versions et notes d'exemple.</li>
+      <li><strong>jw.org</strong> et ses serveurs : textes que tu demandes à télécharger ou à consulter.</li>
+      <li><strong>pCloud</strong> : seulement si tu donnes à Carnet un lien pCloud.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Une question ?</h2>
+    <p>Écris à l'adresse d'assistance affichée sur l'écran de connexion de Google, en touchant le nom « Carnet ».</p>
+    <p class="sub">Page mise à jour le 22 décembre 2026.</p>
+  </section>
+
+  <section id="en" lang="en">
+    <h2>Privacy (English)</h2>
+    <p>Your notes are yours. The author of Carnet and CarnetJW does not receive them, cannot read them and keeps no copy. There are no ads, no analytics and no Carnet account.</p>
+    <ul>
+      <li><strong>Where notes are stored:</strong> on your device, in the backup files or sync folder you choose, and in your own Google Drive only if you turn on sync between devices. If Android backup is on, Android may also copy the app's data to your Google account.</li>
+      <li><strong>Google Drive access:</strong> only the hidden folder reserved for Carnet (<code>drive.appdata</code>). Carnet cannot see any of your other files.</li>
+      <li><strong>What is stored there:</strong> your notes, their folders and photos, and a random identifier for each device. It is used only to keep your devices in sync.</li>
+      <li><strong>Transfer:</strong> your devices talk directly to Google over an encrypted connection. Nothing goes through a server run by the author, and nothing is sold, shared or used for anything else. The authorization stays on your device.</li>
+      <li><strong>Stop and delete:</strong> turn sync off in Carnet; delete the cloud copy in <a href="https://drive.google.com/drive/settings">Google Drive</a> (Settings → Manage apps → Carnet → Delete hidden app data); remove access in your <a href="https://myaccount.google.com/connections">Google Account connections</a>.</li>
+      <li><strong>Other connections:</strong> spdyn1.github.io (new versions, sample notes), jw.org and its servers (texts you ask for), and pCloud if you give Carnet a pCloud link. Your notes are not sent to them.</li>
+      <li><strong>Contact:</strong> use the support address shown on Google's sign-in screen when you tap the name “Carnet”.</li>
+    </ul>
+    <p>Carnet's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  </section>
+
+  <footer><a href="./">Carnet</a></footer>
+</main>
+</body>
+</html>
