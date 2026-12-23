@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 27,
+  "versionName": "0.4.9",
+  "date": "2026-12-23",
+  "notes": "Même numéro de version que Coucou Aidant, dont les messages d'échec sont maintenant plus clairs.",
+  "notes_en": "Same version number as Coucou Aidant, which now shows clearer messages when a connection fails."
+ },
+ {
   "versionCode": 26,
   "versionName": "0.4.8",
   "date": "2026-12-23",
