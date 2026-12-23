@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 26,
+  "versionName": "0.4.8",
+  "date": "2026-12-23",
+  "notes": "Sonnerie d'appel : sonore ou muette, au choix (carte « Appels sans code »). Muette, le téléphone vibre et l'appel s'affiche quand même.",
+  "notes_en": "Call ringer: on or muted, your choice (“Calls without a code” card). When muted, the phone vibrates and the call still shows."
+ },
+ {
   "versionCode": 25,
   "versionName": "0.4.7",
   "date": "2026-12-23",
