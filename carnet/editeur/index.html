@@ -838,7 +838,7 @@ kbd { background: var(--mantle); border: 1px solid var(--surface1); border-radiu
   <div class="btns"><button onclick="this.closest('dialog').close()" data-i="dlg.annuler"></button><button id="remplOk"></button></div></dialog>
 
 <dialog id="helpDlg">
-  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 297 · commit 50f3d3b · construit le 23/12/2026 08:26">v297 · 23 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
+  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 298 · commit b2e0cd6 · construit le 23/12/2026 08:33">v298 · 23 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
   <nav id="aideNav"></nav>
   <div id="helpCorps">
   <table class="help">
@@ -2141,9 +2141,9 @@ const SynchroNav = (() => {
   /** Un autre appareil a une version plus récente : rien n'est envoyé ni reçu. */
   class TropAncien extends Error {}
 
-  /** Un tour de synchro ; une seule fenêtre à la fois. [nuage] : liste() → [[id, nom, taille]], lire(id) → octets ou null, deposer(nom, octets) → id, effacer(id). */
+  /** Un tour de synchro ; une seule fenêtre à la fois. [nuage] : liste() → [[id, nom, taille]], lire(id) → octets ou null, deposer(nom, octets) → id, effacer(id). [recu] : appelé quand les notes sont là, avant les photos. */
   class Echange {
-    constructor(registre, nuage) { Object.assign(this, { r: registre, nuage }); }
+    constructor(registre, nuage, recu = null) { Object.assign(this, { r: registre, nuage, recu }); }
 
     async synchroniser() {
       const r = this.r, recues = new Set();
@@ -2158,6 +2158,7 @@ const SynchroNav = (() => {
       } while (r.reprises !== reprises);
       await r.ranger();
       await r.noter();
+      await this.recu?.();
       const envoyees = await this.envoyer(new Set(fichiers.map(f => f[1])));
       await this.regrouper();
       let photos = await this.chargerPhotos(fichiers);
@@ -2435,10 +2436,10 @@ const DriveNav = (() => {
         await navigator.locks.request(VERROU, async () => {
           const r = NotesIDB.registre;
           if (!r) return;
-          const avant = r.recrites;
-          let b;
-          try { b = await new SynchroNav.Echange(r, this.drive).synchroniser(); }
-          finally { if (r.recrites !== avant) { await NotesIDB.relire(); NotesIDB.canal?.postMessage(1); } }      // même coupé, un tour a pu recevoir des notes
+          let vues = r.recrites, b;
+          const montrer = async () => { if (r.recrites !== vues) { vues = r.recrites; await NotesIDB.relire(); NotesIDB.canal?.postMessage(1); } };
+          try { b = await new SynchroNav.Echange(r, this.drive, montrer).synchroniser(); }      // des centaines de photos prennent une minute : les notes d'abord
+          finally { await montrer(); }                         // même coupé, un tour a pu recevoir des notes
           if (b.photosPosees.length) { NotesIDB.canal?.postMessage({ photos: b.photosPosees }); NotesIDB.photosRecues(b.photosPosees); }
           Object.assign(this.etat, { derniere: Date.now(), panne: null, detail: null, photosManquantes: b.photosManquantes });
         });
