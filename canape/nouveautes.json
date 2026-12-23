@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 3,
+  "versionName": "0.2.1",
+  "date": "2026-12-23",
+  "notes": "Le son coupé se voit mieux : le bouton dit « Couper » ou « Remettre »",
+  "notes_en": "Muted sound is easier to see: the button says “Mute” or “Unmute”"
+ },
+ {
   "versionCode": 2,
   "versionName": "0.2.0",
   "date": "2026-12-23",
