@@ -2,6 +2,8 @@
 # Clic droit → « Exécuter avec PowerShell » (il demandera les droits administrateur).
 $ErrorActionPreference = 'Continue'
 $Dossier = 'C:\Program Files\Coucou'
+# Fenêtre à une taille qui tient sur un petit écran
+try { $ui = $Host.UI.RawUI; $ui.WindowSize = New-Object Management.Automation.Host.Size ([Math]::Min(100, $ui.WindowSize.Width)), ([Math]::Min(24, $ui.WindowSize.Height)); $ui.BufferSize = New-Object Management.Automation.Host.Size $ui.WindowSize.Width, 300; Clear-Host } catch { }
 
 $admin = (New-Object Security.Principal.WindowsPrincipal([Security.Principal.WindowsIdentity]::GetCurrent())).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
 if (-not $admin) {
