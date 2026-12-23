@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 25,
+  "versionName": "0.4.7",
+  "date": "2026-12-23",
+  "notes": "L'aidant lit la vraie raison quand un appel n'aboutit pas : déjà connecté, occupé ou pas de réponse.",
+  "notes_en": "The helper now reads the real reason when a call does not go through: already connected, busy or no answer."
+ },
+ {
   "versionCode": 24,
   "versionName": "0.4.6",
   "date": "2026-12-22",
