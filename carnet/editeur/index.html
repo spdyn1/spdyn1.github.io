@@ -839,7 +839,7 @@ kbd { background: var(--mantle); border: 1px solid var(--surface1); border-radiu
   <div class="btns"><button onclick="this.closest('dialog').close()" data-i="dlg.annuler"></button><button id="remplOk"></button></div></dialog>
 
 <dialog id="helpDlg">
-  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 302 · commit c65734e · construit le 23/12/2026 16:46">v302 · 23 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
+  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 303 · commit a0a4b4c · construit le 23/12/2026 19:43">v303 · 23 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
   <nav id="aideNav"></nav>
   <div id="helpCorps">
   <table class="help">
@@ -3558,9 +3558,15 @@ renumber();
 Stockage.noter(store);      // les identifiants de paragraphes viennent d'être renumérotés : ce n'est pas un changement
 
 let saveTimer = null;
+/** Donne tout de suite leur identifiant aux nouveaux paragraphes : sinon la synchro le fait en récrivant la note, et l'historique d'annulation est perdu. Note vide : rien (la synchro ne compte pas son paragraphe). */
+function identifier(n) {
+  const a = n.paragraphs, p = a[0];
+  if (a.length === 1 && !p.uid && !p.text && !p.comment && !p.images?.length) return;
+  for (const q of a) q.uid ||= uuid();
+}
 function save(modifie = true) {
   const n = note();
-  if (n && modifie) { n.modified = Date.now(); n.appareil = "bureau"; }
+  if (n && modifie) { n.modified = Date.now(); n.appareil = "bureau"; identifier(n); }
   clearTimeout(saveTimer);
   saveTimer = setTimeout(() => {
     try { Stockage.sauver(store); } catch (e) { toast(tr("js.save.err", e.message)); }
@@ -3575,6 +3581,7 @@ function snapshot(force = false) {
   const now = Date.now();
   if (!force && now - lastSnap < 800) return;                  // la frappe continue = une seule étape
   lastSnap = now;
+  identifier(n);                                               // un paragraphe rétabli reste le même pour les autres appareils
   undoStack.push(JSON.stringify({ title: n.title, paragraphs: n.paragraphs, focus: focusId }));
   if (undoStack.length > 200) undoStack.shift();
   redoStack = [];
