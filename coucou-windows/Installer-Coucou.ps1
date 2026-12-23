@@ -12,7 +12,7 @@ $ErrorActionPreference = 'Stop'
 $Dossier = 'C:\Program Files\Coucou'
 $MoiMeme = $MyInvocation.MyCommand.Path
 # Fenêtre ramenée à une taille qui tient sur un petit écran (sinon PowerShell ouvre 50 lignes, plus haut que l'écran)
-try { $ui = $Host.UI.RawUI; $ui.WindowSize = New-Object Management.Automation.Host.Size ([Math]::Min(100, $ui.WindowSize.Width)), ([Math]::Min(24, $ui.WindowSize.Height)); Clear-Host } catch { }
+try { $ui = $Host.UI.RawUI; $ui.WindowSize = New-Object Management.Automation.Host.Size ([Math]::Min(100, $ui.WindowSize.Width)), ([Math]::Min(24, $ui.WindowSize.Height)); $ui.BufferSize = New-Object Management.Automation.Host.Size $ui.WindowSize.Width, 300; Clear-Host } catch { }
 Write-Host ''; Write-Host '  Installation de Coucou' -ForegroundColor Cyan; Write-Host ''
 $b64Exe = @'
 TVqQAAMAAAAEAAAA//8AALgAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
