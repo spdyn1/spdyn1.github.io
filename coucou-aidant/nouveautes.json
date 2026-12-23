@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 17,
+  "versionName": "0.4.9",
+  "date": "2026-12-23",
+  "notes": "Messages d'échec plus clairs : ce qui se passe, quoi faire, « Réessayer » et « Copier les infos techniques ». Avis « Visualisation seule » quand le contrôle est coupé.",
+  "notes_en": "Clearer messages when a connection fails: what is happening, what to do, “Try again” and “Copy technical details”. “View only” notice when control is off."
+ },
+ {
   "versionCode": 16,
   "versionName": "0.4.8",
   "date": "2026-12-23",
