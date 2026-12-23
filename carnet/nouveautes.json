@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 206,
+  "versionName": "1.0.106",
+  "date": "2026-12-23",
+  "notes": "Synchro entre appareils : quand un même texte a deux versions, la fenêtre de synchro donne la liste des textes à départager ; touche une note pour y aller.",
+  "notes_en": "Sync between devices: when a text has two versions, the sync window now lists the texts to sort out; tap a note to go there."
+ },
+ {
   "versionCode": 205,
   "versionName": "1.0.105",
   "date": "2026-12-23",
@@ -201,12 +208,5 @@
   "date": "2026-11-30",
   "notes": "Photo en plein écran : balayer passe aux autres photos de la note.",
   "notes_en": "Full-screen photo: swipe to the note's other photos."
- },
- {
-  "versionCode": 176,
-  "versionName": "1.0.76",
-  "date": "2026-11-30",
-  "notes": "Export PDF : choix du bandeau-titre et du nom de la note ; déplier / replier d'un niveau (⋮ et sélection) ; aide à jour",
-  "notes_en": "PDF export: choose the title banner and the note name; expand / collapse one level (⋮ and selection); help updated"
  }
 ]
