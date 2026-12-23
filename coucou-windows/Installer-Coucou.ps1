@@ -11,6 +11,9 @@
 $ErrorActionPreference = 'Stop'
 $Dossier = 'C:\Program Files\Coucou'
 $MoiMeme = $MyInvocation.MyCommand.Path
+# Fenêtre ramenée à une taille qui tient sur un petit écran (sinon PowerShell ouvre 50 lignes, plus haut que l'écran)
+try { $ui = $Host.UI.RawUI; $ui.WindowSize = New-Object Management.Automation.Host.Size ([Math]::Min(100, $ui.WindowSize.Width)), ([Math]::Min(24, $ui.WindowSize.Height)); Clear-Host } catch { }
+Write-Host ''; Write-Host '  Installation de Coucou' -ForegroundColor Cyan; Write-Host ''
 $b64Exe = @'
 TVqQAAMAAAAEAAAA//8AALgAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 AAAAgAAAAA4fug4AtAnNIbgBTM0hVGhpcyBwcm9ncmFtIGNhbm5vdCBiZSBydW4gaW4gRE9TIG1v
@@ -40260,10 +40263,11 @@ function Arreter-Coucou {
     $c.Count -gt 0
 }
 if (-not $admin) {
-    Write-Host 'Autorisation administrateur demandee...'
+    Write-Host "  Windows va demander l'autorisation : réponds Oui."
+    Write-Host "  La suite se passe dans une deuxième fenêtre. Celle-ci se fermera toute seule."
     $tournait = Arreter-Coucou
     try { Start-Process powershell -Verb RunAs -Wait -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File `"$MoiMeme`"" }
-    catch { Write-Host "  Autorisation refusee : rien n'a change." -ForegroundColor Yellow; Read-Host 'Entree pour fermer' }
+    catch { Write-Host "  Autorisation refusée : rien n'a changé." -ForegroundColor Yellow; Read-Host '  Entrée pour fermer' }
     # relance dans la session de la personne, sans droits d'administrateur
     if ($tournait -and (Test-Path "$Dossier\Coucou.exe")) { Start-Process "$Dossier\Coucou.exe" -ArgumentList '--veille' }
     return
@@ -40271,21 +40275,24 @@ if (-not $admin) {
 
 try {
     # ── 1. Defender laisse ce dossier tranquille, pour toujours (tout le dossier)
+    $ajoutee = -not ((Get-MpPreference).ExclusionPath -contains $Dossier)
     Add-MpPreference -ExclusionPath $Dossier -ErrorAction SilentlyContinue
     if (-not ((Get-MpPreference).ExclusionPath -contains $Dossier)) {
         Write-Host ''
-        Write-Host "  Defender a refuse l'exclusion. Rien n'a ete installe." -ForegroundColor Red
+        Write-Host "  Defender a refusé l'exception. Rien n'a été installé." -ForegroundColor Red
         if ((Get-MpComputerStatus).IsTamperProtected) {
             Write-Host "  Cause probable : la « protection contre les falsifications » est active." -ForegroundColor Yellow
-            Write-Host "  Securite Windows -> Protection contre les virus et menaces -> Gerer les parametres :" -ForegroundColor Yellow
-            Write-Host "  desactive un instant « Protection contre les falsifications », relance ce script, puis reactive-la." -ForegroundColor Yellow
+            Write-Host "  Sécurité Windows > Protection contre les virus et menaces > Gérer les paramètres :" -ForegroundColor Yellow
+            Write-Host "  désactive un instant « Protection contre les falsifications », relance ce script, puis réactive-la." -ForegroundColor Yellow
         }
-        Read-Host 'Entree pour fermer'; return
+        Read-Host '  Entrée pour fermer'; return
     }
 
     # L'exclusion n'agit pas a la seconde meme : on attend que Defender la confirme, plus une marge.
     # (Sans cela, le 22/12/2026, il a vu le programme pendant qu'on l'ecrivait et a tente de le mettre en quarantaine.)
-    Write-Host 'Defender prend en compte le dossier (une dizaine de secondes)...'
+    # Le dossier (vide) doit exister : sinon CheckExclusion répond « fichier introuvable » (code 2) et l'installation échoue sur un PC neuf.
+    New-Item -ItemType Directory -Force -Path $Dossier | Out-Null
+    Write-Host "  Préparation de l'antivirus : une vingtaine de secondes, patiente..."
     $mp = "$env:ProgramFiles\Windows Defender\MpCmdRun.exe"
     if (Test-Path $mp) {
         $exclu = $false
@@ -40294,12 +40301,11 @@ try {
             if ($LASTEXITCODE -eq 0) { $exclu = $true; break }
             Start-Sleep 1
         }
-        if (-not $exclu) { throw "Defender n'applique pas l'exclusion du dossier. Rien n'a ete installe." }
+        if (-not $exclu) { throw "Defender n'applique pas l'exception du dossier." }
     }
     Start-Sleep 10
 
     # ── 2. Ecriture du programme DIRECTEMENT dans le dossier exclu (il n'apparait jamais ailleurs)
-    New-Item -ItemType Directory -Force -Path $Dossier | Out-Null
     Arreter-Coucou | Out-Null
     [IO.File]::WriteAllBytes("$Dossier\Coucou.exe",          [Convert]::FromBase64String(($b64Exe -replace '\s')))
     [IO.File]::WriteAllBytes("$Dossier\WebView2Loader.dll",  [Convert]::FromBase64String(($b64Dll -replace '\s')))
@@ -40309,11 +40315,17 @@ try {
     $lien.TargetPath = "$Dossier\Coucou.exe"; $lien.Save()
 
     Write-Host ''
-    Write-Host '  Coucou est installe.' -ForegroundColor Green
-    Write-Host "    Dossier : $Dossier  (Defender ne l'analysera plus)."
-    Write-Host '    Ouvre « Coucou » depuis le menu Demarrer, puis appaire le telephone de ton aidant (une seule fois).'
+    Write-Host '  Coucou est installé.' -ForegroundColor Green
+    Write-Host "  Dossier : $Dossier (Defender ne l'analyse plus)."
+    Write-Host '  Ouvre « Coucou » depuis le menu Démarrer.'
 } catch {
     Write-Host ''
-    Write-Host "  Echec : $_" -ForegroundColor Red
+    Write-Host "  Échec : $_" -ForegroundColor Red
+    # Rien n'est installé : on ne laisse ni exception Defender ni dossier vide derrière nous
+    if (-not (Test-Path "$Dossier\Coucou.exe")) {
+        Remove-Item $Dossier -Recurse -Force -ErrorAction SilentlyContinue
+        if ($ajoutee) { Remove-MpPreference -ExclusionPath $Dossier -ErrorAction SilentlyContinue }
+        Write-Host "  Rien n'a été installé, et l'antivirus est comme avant."
+    }
 }
-Write-Host ''; Read-Host 'Appuie sur Entree pour fermer'
+Write-Host ''; Read-Host '  Entrée pour fermer'
