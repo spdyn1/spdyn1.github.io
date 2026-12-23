@@ -5,47 +5,129 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Coucou — aide à distance</title>
 <style>
-  body { background: #11111b; color: #cdd6f4; font: 18px/1.5 system-ui, sans-serif; margin: 0; padding: 32px 16px; }
-  main { max-width: 32em; margin: auto; }
-  h1 { font-weight: 300; font-size: 2.4em; margin: 0 0 .2em; }
-  p, li { color: #a6adc8; }
-  a.bouton { display: inline-block; margin-top: 1em; padding: .7em 1.4em; border-radius: 99px; background: #a6e3a1; color: #11111b; text-decoration: none; font-weight: 600; }
+  :root { color-scheme: dark; }
+  body { background: #11111b; color: #cdd6f4; font: 17px/1.55 system-ui, sans-serif; margin: 0; padding: 26px 16px 60px; }
+  main { max-width: 680px; margin: auto; }
+  h1 { font-size: 2em; margin: 0 0 .2em; }
+  h2 { font-size: 1.25em; margin: 1.6em 0 .5em; }
   a { color: #89b4fa; }
-  [data-l] { display: none; } [data-l].on { display: block; }
-  .lang { float: right; } .lang button { background: #313244; color: #cdd6f4; border: 0; border-radius: 8px; padding: 4px 10px; font: inherit; margin-left: 6px; cursor: pointer; }
-  .qr { text-align: center; margin-top: 2.5em; }
-  .qr img { width: 200px; height: 200px; background: #fff; padding: 8px; border-radius: 12px; }
-  .qr p { margin: .3em 0 0; font-family: ui-monospace, monospace; font-size: .85em; word-break: break-all; }
+  .doux { color: #a6adc8; }
+  .lang { float: right; } .lang button { background: #313244; color: #cdd6f4; border: 0; border-radius: 8px; padding: 5px 11px; font: inherit; margin-left: 6px; cursor: pointer; }
+  .onglets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 18px 0 22px; }
+  .onglets button { background: #1e1e2e; color: #cdd6f4; border: 2px solid #313244; border-radius: 16px; padding: 12px 6px; font: inherit; font-weight: 600; line-height: 1.25; cursor: pointer; }
+  .onglets button span { display: block; font-size: 1.6em; }
+  .onglets button[aria-selected=true] { background: #89b4fa; border-color: #89b4fa; color: #11111b; }
+  .bouton { display: block; text-align: center; background: #a6e3a1; color: #11111b; font-size: 1.3em; font-weight: 800; text-decoration: none; border-radius: 16px; padding: 17px; margin: 20px 0 6px; }
+  .sous { text-align: center; color: #9399b2; font-size: .95em; margin: 0; }
+  .attention { background: #f9e2af; color: #11111b; border-radius: 12px; padding: 13px 16px; margin: 18px 0; font-weight: 600; }
+  .astuce { background: #313244; border-left: 5px solid #89b4fa; border-radius: 10px; padding: 12px 15px; margin-top: 16px; }
+  .e { display: flex; gap: 14px; align-items: flex-start; background: #1e1e2e; border-radius: 18px; padding: 14px 16px; margin-top: 12px; }
+  .n { flex: none; width: 42px; height: 42px; border-radius: 50%; background: #89b4fa; color: #11111b; font-weight: 800; display: grid; place-items: center; font-size: 1.25em; }
+  .e b.t { display: block; font-size: 1.08em; }
+  code { background: #313244; border-radius: 6px; padding: 1px 6px; font-size: .92em; overflow-wrap: anywhere; }
+  .qr { text-align: center; margin-top: 2em; }
+  .qr img { width: 180px; height: 180px; background: #fff; padding: 8px; border-radius: 12px; }
+  body:not([data-langue=en]) [data-l=en], body[data-langue=en] [data-l=fr] { display: none !important; }
+  section { display: none; } section.on { display: block; }
 </style>
 </head>
 <body>
 <main>
   <div class="lang"><button data-b="fr">Français</button><button data-b="en">English</button></div>
+  <h1>👋 Coucou</h1>
+  <p class="doux" data-l="fr">Un proche de confiance voit ton écran et t'aide à distance, seulement quand tu le veux.</p>
+  <p class="doux" data-l="en">Someone you trust sees your screen and helps you from afar, only when you want it.</p>
 
-  <div data-l="fr">
-    <h1>👋 Coucou</h1>
-    <p>Quelqu'un te dépanne à distance ? Cette appli lui montre ton écran et lui laisse toucher et taper à ta place, seulement pendant une session que tu autorises. Un code à usage unique, un bouton pour tout arrêter.</p>
-    <a class="bouton" href="Coucou.apk">Télécharger l'APK</a>
-    <p>Nécessite Android 9 ou plus récent.</p>
-    <p>Android te demandera d'autoriser l'installation depuis ce site. Ensuite, Coucou signale elle-même chaque nouvelle version.</p>
-    <p><a href="https://coucou.legift.fr/guide">Comment ça marche ?</a></p>
+  <div class="onglets" role="tablist">
+    <button role="tab" data-o="android"><span>📱</span><i data-l="fr" style="font-style:normal">Téléphone Android</i><i data-l="en" style="font-style:normal">Android phone</i></button>
+    <button role="tab" data-o="windows"><span>💻</span>PC Windows</button>
+    <button role="tab" data-o="aider"><span>🤝</span><i data-l="fr" style="font-style:normal">C'est moi qui aide</i><i data-l="en" style="font-style:normal">I am the helper</i></button>
   </div>
 
-  <div data-l="en">
-    <h1>👋 Coucou <small>· remote help</small></h1>
-    <p>Someone is helping you from afar? This app shows them your screen and lets them tap and type for you, only during a session you allow. A one-time code, one button to stop everything.</p>
-    <a class="bouton" href="Coucou.apk">Download the APK</a>
-    <p>Requires Android 9 or newer.</p>
-    <p>Android will ask you to allow installing from this site. After that, the app tells you about each new version.</p>
-    <p><a href="https://coucou.legift.fr/guide?lang=en">How does it work?</a></p>
-  </div>
-  <div class="qr"><img src="qr.svg" alt="QR code"><p>spdyn1.github.io/coucou/</p></div>
+  <section id="s-android">
+    <div data-l="fr">
+      <a class="bouton" href="Coucou.apk">⬇ Télécharger pour Android</a>
+      <p class="sous">Android 9 ou plus récent</p>
+      <p>Coucou montre ton écran à la personne qui t'aide et la laisse toucher et taper à ta place, seulement pendant une session que tu autorises. Un code à usage unique, un bouton pour tout arrêter.</p>
+      <p>Android te demandera d'autoriser l'installation depuis ce site. Ensuite, Coucou signale elle-même chaque nouvelle version.</p>
+    </div>
+    <div data-l="en">
+      <a class="bouton" href="Coucou.apk">⬇ Download for Android</a>
+      <p class="sous">Android 9 or newer</p>
+      <p>Coucou shows your screen to the person helping you and lets them tap and type for you, only during a session you allow. A one-time code, one button to stop everything.</p>
+      <p>Android will ask you to allow installing from this site. After that, the app tells you about each new version.</p>
+    </div>
+    <div class="qr"><img src="qr.svg" alt="QR code"><p class="sous">spdyn1.github.io/coucou</p></div>
+  </section>
+
+  <section id="s-windows">
+    <div data-l="fr">
+      <div class="attention">⚠️ N'installe Coucou que si tu connais la personne qui va t'aider. Elle pourra voir ton écran et utiliser ton ordinateur.</div>
+      <a class="bouton" href="../coucou-windows/Installer-Coucou.ps1" download>⬇ Télécharger pour Windows</a>
+      <p class="sous">Windows 10 ou 11 · version <span class="version-windows">0.3.2</span></p>
+      <h2>Ensuite, en trois étapes</h2>
+      <p class="doux">Une seule fois, de préférence avec la personne qui t'aide à côté de toi.</p>
+      <div class="e"><div class="n">1</div><div><b class="t">Garder le fichier</b>Chrome ne dit souvent rien. Edge prévient que le fichier « risque d'endommager votre appareil » : choisis <b>Conserver</b>. Le message a disparu&nbsp;? Clique sur la flèche ⬇ en haut à droite du navigateur, il y est encore. Le fichier s'appelle <code>Installer-Coucou.ps1</code>, dans ton dossier <b>Téléchargements</b>.</div></div>
+      <div class="e"><div class="n">2</div><div><b class="t">Lancer l'installation</b><b>Clic droit</b> sur ce fichier → <b>Exécuter avec PowerShell</b>. Une fenêtre noire ou bleue s'ouvre, c'est normal. Si elle pose une question sur la « stratégie d'exécution », tape <b>O</b> puis <b>Entrée</b>.</div></div>
+      <div class="e"><div class="n">3</div><div><b class="t">Autoriser, puis ouvrir</b>Windows demande l'autorisation administrateur : clique <b>Oui</b>. Quand la fenêtre affiche « Coucou est installé », ouvre <b>Coucou</b> depuis le menu Démarrer.</div></div>
+      <div class="astuce">🛡️ L'installateur demande à l'antivirus Windows de ne plus analyser le dossier de Coucou (<code>C:\Program Files\Coucou</code>), car il le prend parfois à tort pour un virus. <b>Rien n'est envoyé sur Internet</b> par l'installateur : le programme est contenu dans le fichier téléchargé.</div>
+      <h2>Pour être appelé sans code</h2>
+      <p>Dans Coucou : <b>📞 Appels sans code → Ajouter un aidant</b>. La personne qui t'aide vise le code QR avec son appli <b>Coucou Aidant</b>. À faire une seule fois.</p>
+      <p class="doux">Pour tout retirer : télécharge <a href="../coucou-windows/Desinstaller-Coucou.ps1" download>Desinstaller-Coucou.ps1</a> et lance-le de la même façon.</p>
+    </div>
+    <div data-l="en">
+      <div class="attention">⚠️ Install Coucou only if you know the person who will help you. They will be able to see your screen and use your computer.</div>
+      <a class="bouton" href="../coucou-windows/Installer-Coucou.ps1" download>⬇ Download for Windows</a>
+      <p class="sous">Windows 10 or 11 · version <span class="version-windows">0.3.2</span></p>
+      <h2>Then, three steps</h2>
+      <p class="doux">Only once, preferably with your helper next to you.</p>
+      <div class="e"><div class="n">1</div><div><b class="t">Keep the file</b>Chrome often says nothing. Edge warns that the file could harm your device: choose <b>Keep</b>. Message gone? Click the ⬇ arrow at the top right of the browser, it is still there. The file is called <code>Installer-Coucou.ps1</code>, in your <b>Downloads</b> folder.</div></div>
+      <div class="e"><div class="n">2</div><div><b class="t">Start the installation</b><b>Right-click</b> the file → <b>Run with PowerShell</b>. A black or blue window opens, this is normal. If it asks about the “execution policy”, type <b>Y</b> then <b>Enter</b>.</div></div>
+      <div class="e"><div class="n">3</div><div><b class="t">Allow, then open</b>Windows asks for administrator permission: click <b>Yes</b>. When the window says “Coucou est installe” (installed; the installer speaks French), open <b>Coucou</b> from the Start menu.</div></div>
+      <div class="astuce">🛡️ The installer asks the Windows antivirus to stop scanning the Coucou folder (<code>C:\Program Files\Coucou</code>), because it sometimes mistakes it for a virus. The installer <b>sends nothing over the Internet</b>: the program is inside the downloaded file.</div>
+      <h2>To be called without a code</h2>
+      <p>In Coucou: <b>📞 Calls without a code → Add a helper</b>. Your helper aims at the QR code with the <b>Coucou Aidant</b> app. Only once.</p>
+      <p class="doux">To remove everything: download <a href="../coucou-windows/Desinstaller-Coucou.ps1" download>Desinstaller-Coucou.ps1</a> and run it the same way.</p>
+    </div>
+  </section>
+
+  <section id="s-aider">
+    <div data-l="fr">
+      <a class="bouton" href="../coucou-aidant/">📱 Appli Coucou Aidant (Android)</a>
+      <p class="sous">Pour aider depuis ton téléphone, avec ou sans code</p>
+      <a class="bouton" href="https://coucou.legift.fr/">🖥️ Aider depuis un navigateur</a>
+      <p class="sous">Ordinateur, iPhone, iPad : avec le code qu'on te donne</p>
+      <p>La personne que tu aides, elle, ouvre <b>spdyn1.github.io/coucou</b> sur son appareil : la page lui montre directement la bonne version.</p>
+      <p class="doux">Il faut un accès d'aidant : un compte legift.fr ou un lien d'invitation. On ne peut aider qu'un téléphone Android ou un PC Windows, pas un iPhone ni un Mac.</p>
+    </div>
+    <div data-l="en">
+      <a class="bouton" href="../coucou-aidant/">📱 Coucou Aidant app (Android)</a>
+      <p class="sous">To help from your phone, with or without a code</p>
+      <a class="bouton" href="https://coucou.legift.fr/">🖥️ Help from a browser</a>
+      <p class="sous">Computer, iPhone, iPad: with the code you are given</p>
+      <p>The person you help opens <b>spdyn1.github.io/coucou</b> on their device: the page shows them the right version straight away.</p>
+      <p class="doux">You need helper access: a legift.fr account or an invitation link. Only Android phones and Windows PCs can be helped, not iPhones or Macs.</p>
+    </div>
+  </section>
+
+  <p style="text-align:center;margin-top:2.2em"><a data-l="fr" href="https://coucou.legift.fr/guide">❓ Comment ça marche ?</a><a data-l="en" href="https://coucou.legift.fr/guide?lang=en">❓ How does it work?</a></p>
 </main>
 <script>
-const l = (navigator.language || 'en').startsWith('fr') ? 'fr' : 'en';
-function set(x) { document.querySelectorAll('[data-l]').forEach(e => e.classList.toggle('on', e.dataset.l === x)); document.documentElement.lang = x; }
-document.querySelectorAll('[data-b]').forEach(b => b.onclick = () => set(b.dataset.b));
-set(l);
+const $$ = s => document.querySelectorAll(s), noms = ['android', 'windows', 'aider'];
+function langue(x) { document.body.dataset.langue = document.documentElement.lang = x; }
+function onglet(o) { $$('section').forEach(s => s.classList.toggle('on', s.id === 's-' + o)); $$('[data-o]').forEach(b => b.setAttribute('aria-selected', b.dataset.o === o)); }
+// L'onglet demandé dans l'adresse (#windows…) passe avant l'appareil reconnu.
+function choisir() {
+  const demande = location.hash.slice(1), ua = navigator.userAgent;
+  onglet(noms.includes(demande) ? demande
+    : /Windows/.test(ua) ? 'windows'
+    : /Android/.test(ua) || (/Linux/.test(ua) && navigator.maxTouchPoints > 0) ? 'android'   // téléphone en « version ordinateur »
+    : 'aider');
+}
+$$('[data-b]').forEach(b => b.onclick = () => langue(b.dataset.b));
+$$('[data-o]').forEach(b => b.onclick = () => { history.replaceState(null, '', '#' + b.dataset.o); onglet(b.dataset.o); });
+addEventListener('hashchange', choisir);
+langue((navigator.language || 'en').startsWith('fr') ? 'fr' : 'en'); choisir();
 </script>
 </body>
 </html>
