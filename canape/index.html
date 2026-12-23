@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canapé</title>
+<style>
+  body { background: #000; color: #cdd6f4; font: 18px/1.5 system-ui, sans-serif; margin: 0; padding: 32px 16px; }
+  main { max-width: 32em; margin: auto; }
+  h1 { font-weight: 300; font-size: 2.4em; margin: 0 0 .2em; }
+  p, li { color: #a6adc8; }
+  a.bouton { display: inline-block; margin-top: 1em; padding: .7em 1.4em; border-radius: 99px; background: #f9e2af; color: #11111b; text-decoration: none; font-weight: 600; }
+  .qr { text-align: center; margin-top: 2.5em; }
+  .qr img { width: 200px; height: 200px; background: #fff; padding: 8px; border-radius: 12px; }
+  .qr p { margin: .3em 0 0; font-family: ui-monospace, monospace; font-size: .85em; word-break: break-all; }
+</style>
+</head>
+<body>
+<main>
+  <h1>🛋️ Canapé</h1>
+  <p>La télécommande qui marche de loin : allumer, choisir la chaîne, régler le son. Version <span id="version">0.2.0</span>.</p>
+  <a class="bouton" href="Canape.apk">Télécharger l'APK</a>
+  <ol>
+    <li>Installe l'appli et ouvre-la.</li>
+    <li>Colle le lien secret que tu as reçu.</li>
+    <li>Tape ton code à 6 chiffres, puis « Relier ». C'est tout, une seule fois.</li>
+  </ol>
+  <p>Sans lien ni code, l'appli ne commande rien. Elle signale elle-même chaque nouvelle version.</p>
+  <div class="qr"><img src="qr.svg" alt="QR code"><p>spdyn1.github.io/canape/</p></div>
+</main>
+</body>
+</html>
