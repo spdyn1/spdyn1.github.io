@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carnet : confidentialité</title>
-<meta name="description" content="Ce que Carnet et CarnetJW font de tes notes et de l'accès à Google Drive.">
+<meta name="description" content="Ce que Carnet et CarnetJW font de tes notes et de l'accès à Google Drive ou à Dropbox.">
 <style>
   :root {
     --bg: #eff1f5; --card: #ffffff; --text: #4c4f69; --soft: #6c6f85; --line: #ccd0da;
@@ -88,7 +88,7 @@
     <ul>
       <li>Sur ton appareil ; avec l'éditeur en ligne, dans ton navigateur.</li>
       <li>Dans les fichiers de sauvegarde ou le dossier de synchro que tu choisis toi-même.</li>
-      <li>Dans ton propre Google Drive, seulement si tu actives la synchro entre appareils.</li>
+      <li>Dans ton propre Google Drive ou ton propre Dropbox, à ton choix, seulement si tu actives la synchro entre appareils.</li>
       <li>Si la sauvegarde d'Android est active sur ton téléphone, Android peut copier les données de l'appli dans ton compte Google. Cela se règle dans les paramètres du téléphone.</li>
     </ul>
   </section>
@@ -106,11 +106,21 @@
   </section>
 
   <section>
+    <h2>Synchro par Dropbox</h2>
+    <ul>
+      <li><strong>Accès demandé :</strong> uniquement le dossier <code>Applications/Carnet spdyn1</code> de ton Dropbox, et les informations de base de ton compte. Carnet n'en utilise que l'adresse, pour l'afficher, et un numéro, pour reconnaître ton compte. Il ne peut voir aucun autre de tes fichiers.</li>
+      <li><strong>Le reste est comme pour Google Drive :</strong> mêmes données, même usage, échange direct et chiffré entre tes appareils et Dropbox, rien par un serveur de l'auteur.</li>
+      <li><strong>Autorisation :</strong> elle reste sur ton appareil. Dans l'éditeur en ligne, elle dure environ quatre heures ; « Arrêter » l'efface, avec l'adresse du compte.</li>
+    </ul>
+  </section>
+
+  <section>
     <h2>Arrêter et effacer</h2>
     <ul>
       <li><strong>Arrêter la synchro :</strong> dans Carnet, ouvre « Synchro entre appareils… ». Tes notes restent sur l'appareil.</li>
-      <li><strong>Effacer la copie du nuage :</strong> sur <a href="https://drive.google.com/drive/settings">Google Drive</a>, Paramètres → Gérer les applications → Carnet → Supprimer les données d'application masquées.</li>
+      <li><strong>Effacer la copie de Google Drive :</strong> sur <a href="https://drive.google.com/drive/settings">Google Drive</a>, Paramètres → Gérer les applications → Carnet → Supprimer les données d'application masquées.</li>
       <li><strong>Retirer l'accès :</strong> dans les <a href="https://myaccount.google.com/connections">connexions de ton compte Google</a>.</li>
+      <li><strong>Avec Dropbox :</strong> arrête la synchro sur tous tes appareils, supprime le dossier <code>Applications/Carnet spdyn1</code>, puis retire l'accès dans les <a href="https://www.dropbox.com/account/connected_apps">applications connectées</a>. Dropbox garde un temps les fichiers supprimés.</li>
     </ul>
   </section>
 
@@ -133,11 +143,12 @@
     <h2>Privacy (English)</h2>
     <p>Your notes are yours. The author of Carnet and CarnetJW does not receive them, cannot read them and keeps no copy. There are no ads, no analytics and no Carnet account.</p>
     <ul>
-      <li><strong>Where notes are stored:</strong> on your device (in your browser with the online editor), in the backup files or sync folder you choose, and in your own Google Drive only if you turn on sync between devices. If Android backup is on, Android may also copy the app's data to your Google account.</li>
+      <li><strong>Where notes are stored:</strong> on your device (in your browser with the online editor), in the backup files or sync folder you choose, and in your own Google Drive or Dropbox, whichever you choose, only if you turn on sync between devices. If Android backup is on, Android may also copy the app's data to your Google account.</li>
       <li><strong>Google Drive access:</strong> only the hidden folder reserved for Carnet (<code>drive.appdata</code>). Carnet cannot see any of your other files.</li>
       <li><strong>What is stored there:</strong> your notes, their folders and photos, and a random identifier for each device. It is used only to keep your devices in sync.</li>
       <li><strong>Transfer:</strong> your devices talk directly to Google over an encrypted connection. Nothing goes through a server run by the author, and nothing is sold, shared or used for anything else. The authorization stays on your device. In the online editor it lasts about one hour, and the browser also remembers the address of your Google account so it can suggest the same one next time; “Stop” erases both.</li>
-      <li><strong>Stop and delete:</strong> turn sync off in Carnet; delete the cloud copy in <a href="https://drive.google.com/drive/settings">Google Drive</a> (Settings → Manage apps → Carnet → Delete hidden app data); remove access in your <a href="https://myaccount.google.com/connections">Google Account connections</a>.</li>
+      <li><strong>Dropbox access:</strong> only the <code>Apps/Carnet spdyn1</code> folder of your Dropbox, and basic account information, of which Carnet only uses the address, to show it, and an identifier, to recognise your account. Same data, same use and same direct encrypted transfer as with Google Drive. In the online editor the authorization lasts about four hours; “Stop” erases it, along with the account address.</li>
+      <li><strong>Stop and delete:</strong> turn sync off in Carnet; delete the cloud copy in <a href="https://drive.google.com/drive/settings">Google Drive</a> (Settings → Manage apps → Carnet → Delete hidden app data); remove access in your <a href="https://myaccount.google.com/connections">Google Account connections</a>. With Dropbox: stop syncing on all your devices, delete the <code>Apps/Carnet spdyn1</code> folder, then remove access in <a href="https://www.dropbox.com/account/connected_apps">connected apps</a>; Dropbox keeps deleted files for a while.</li>
       <li><strong>Other connections:</strong> spdyn1.github.io (online editor, new versions, sample notes), and jw.org and its servers (texts you ask for). Your notes are not sent to them.</li>
       <li><strong>Contact:</strong> use the support address shown on Google's sign-in screen when you tap the name “Carnet”.</li>
     </ul>
