@@ -13,6 +13,13 @@ $Dossier = 'C:\Program Files\Coucou'
 $MoiMeme = $MyInvocation.MyCommand.Path
 # Fenêtre ramenée à une taille qui tient sur un petit écran (sinon PowerShell ouvre 50 lignes, plus haut que l'écran)
 try { $ui = $Host.UI.RawUI; $ui.WindowSize = New-Object Management.Automation.Host.Size ([Math]::Min(100, $ui.WindowSize.Width)), ([Math]::Min(24, $ui.WindowSize.Height)); $ui.BufferSize = New-Object Management.Automation.Host.Size $ui.WindowSize.Width, 300; Clear-Host } catch { }
+# Après le « Oui » de Windows, la fenêtre s'ouvre souvent sans avoir le clavier : on tente de le lui donner, et rien n'exige une touche si tout va bien.
+function Au-PremierPlan { try { [void](New-Object -ComObject WScript.Shell).AppActivate($PID) } catch { } }
+function Fermer-Seule {
+    Write-Host ''; Write-Host '  Cette fenêtre se ferme toute seule dans 15 secondes.'
+    try { while ([Console]::KeyAvailable) { [void][Console]::ReadKey($true) } } catch { }   # touches tapées pendant l'attente
+    foreach ($i in 1..75) { try { if ([Console]::KeyAvailable) { break } } catch { }; Start-Sleep -Milliseconds 200 }
+}
 Write-Host ''; Write-Host '  Installation de Coucou' -ForegroundColor Cyan; Write-Host ''
 $b64Exe = @'
 TVqQAAMAAAAEAAAA//8AALgAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
@@ -40267,12 +40274,14 @@ if (-not $admin) {
     Write-Host "  La suite se passe dans une deuxième fenêtre. Celle-ci se fermera toute seule."
     $tournait = Arreter-Coucou
     try { Start-Process powershell -Verb RunAs -Wait -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File `"$MoiMeme`"" }
-    catch { Write-Host "  Autorisation refusée : rien n'a changé." -ForegroundColor Yellow; Read-Host '  Entrée pour fermer' }
+    catch { Write-Host "  Autorisation refusée : rien n'a changé." -ForegroundColor Yellow; Write-Host '  Clique dans cette fenêtre, puis appuie sur Entrée pour la fermer.'; [void](Read-Host) }
     # relance dans la session de la personne, sans droits d'administrateur
     if ($tournait -and (Test-Path "$Dossier\Coucou.exe")) { Start-Process "$Dossier\Coucou.exe" -ArgumentList '--veille' }
     return
 }
 
+$reussi = $false
+Au-PremierPlan
 try {
     # ── 1. Defender laisse ce dossier tranquille, pour toujours (tout le dossier)
     $ajoutee = -not ((Get-MpPreference).ExclusionPath -contains $Dossier)
@@ -40285,7 +40294,7 @@ try {
             Write-Host "  Sécurité Windows > Protection contre les virus et menaces > Gérer les paramètres :" -ForegroundColor Yellow
             Write-Host "  désactive un instant « Protection contre les falsifications », relance ce script, puis réactive-la." -ForegroundColor Yellow
         }
-        Read-Host '  Entrée pour fermer'; return
+        Write-Host '  Clique dans cette fenêtre, puis appuie sur Entrée pour la fermer.'; [void](Read-Host); return
     }
 
     # L'exclusion n'agit pas a la seconde meme : on attend que Defender la confirme, plus une marge.
@@ -40318,6 +40327,7 @@ try {
     Write-Host '  Coucou est installé.' -ForegroundColor Green
     Write-Host "  Dossier : $Dossier (Defender ne l'analyse plus)."
     Write-Host '  Ouvre « Coucou » depuis le menu Démarrer.'
+    $reussi = $true
 } catch {
     Write-Host ''
     Write-Host "  Échec : $_" -ForegroundColor Red
@@ -40328,4 +40338,4 @@ try {
         Write-Host "  Rien n'a été installé, et l'antivirus est comme avant."
     }
 }
-Write-Host ''; Read-Host '  Entrée pour fermer'
+if ($reussi) { Fermer-Seule } else { Write-Host ''; Write-Host '  Clique dans cette fenêtre, puis appuie sur Entrée pour la fermer.'; [void](Read-Host) }

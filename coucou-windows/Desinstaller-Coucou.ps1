@@ -5,12 +5,21 @@ $Dossier = 'C:\Program Files\Coucou'
 # Fenêtre à une taille qui tient sur un petit écran
 try { $ui = $Host.UI.RawUI; $ui.WindowSize = New-Object Management.Automation.Host.Size ([Math]::Min(100, $ui.WindowSize.Width)), ([Math]::Min(24, $ui.WindowSize.Height)); $ui.BufferSize = New-Object Management.Automation.Host.Size $ui.WindowSize.Width, 300; Clear-Host } catch { }
 
+# Après le « Oui » de Windows, la fenêtre s'ouvre souvent sans avoir le clavier : on tente de le lui donner, et rien n'exige une touche si tout va bien.
+function Au-PremierPlan { try { [void](New-Object -ComObject WScript.Shell).AppActivate($PID) } catch { } }
+function Fermer-Seule {
+    Write-Host ''; Write-Host '  Cette fenêtre se ferme toute seule dans 15 secondes.'
+    try { while ([Console]::KeyAvailable) { [void][Console]::ReadKey($true) } } catch { }   # touches tapées pendant l'attente
+    foreach ($i in 1..75) { try { if ([Console]::KeyAvailable) { break } } catch { }; Start-Sleep -Milliseconds 200 }
+}
+
 $admin = (New-Object Security.Principal.WindowsPrincipal([Security.Principal.WindowsIdentity]::GetCurrent())).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)
 if (-not $admin) {
     Start-Process powershell -Verb RunAs -ArgumentList "-NoProfile -ExecutionPolicy Bypass -File `"$($MyInvocation.MyCommand.Path)`""
     return
 }
 
+Au-PremierPlan
 # Fermer Coucou s'il tourne
 Get-Process Coucou -ErrorAction SilentlyContinue | Where-Object { $_.Path -like "$Dossier\*" } | Stop-Process -Force -ErrorAction SilentlyContinue
 Start-Sleep -Milliseconds 500
@@ -27,4 +36,4 @@ Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Coucou" -ErrorAction SilentlyCont
 $reste = ((Get-MpPreference).ExclusionPath -contains $Dossier) -or (Test-Path $Dossier)
 if ($reste) { Write-Host '  Il reste quelque chose : relance ce script.' -ForegroundColor Red }
 else { Write-Host '  Coucou est entièrement retiré, et Defender analyse de nouveau ce dossier.' -ForegroundColor Green }
-Write-Host ''; Read-Host 'Entrée pour fermer'
+if ($reste) { Write-Host ''; Write-Host '  Clique dans cette fenêtre, puis appuie sur Entrée pour la fermer.'; [void](Read-Host) } else { Fermer-Seule }
