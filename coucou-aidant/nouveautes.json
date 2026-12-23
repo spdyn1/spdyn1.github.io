@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 16,
+  "versionName": "0.4.8",
+  "date": "2026-12-23",
+  "notes": "Même numéro de version que Coucou. Chez la personne aidée, la sonnerie d'appel peut maintenant être muette.",
+  "notes_en": "Same version number as Coucou. The helped person can now mute the call ringer."
+ },
+ {
   "versionCode": 15,
   "versionName": "0.4.7",
   "date": "2026-12-23",
