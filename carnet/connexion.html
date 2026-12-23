@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Carnet</title>
+<style>:root { color-scheme: light dark; } body { font: 19px/1.5 system-ui, sans-serif; text-align: center; padding: 15vh 20px; }</style>
+</head>
+<body>
+<p id="t">…</p>
+<script>
+// Retour de la page de Google : la réponse est transmise à l'éditeur ouvert dans l'autre fenêtre, qui vérifie qu'il l'a bien demandée.
+const q = location.hash.slice(1) || location.search.slice(1), p = new URLSearchParams(q), etat = p.get("state") || "";
+history.replaceState(null, "", location.pathname);
+if (etat) localStorage.setItem("google-carnet-retour", q);
+if (etat.startsWith("p.")) location.replace("editeur/");          // même onglet : l'éditeur la lira en s'ouvrant
+else {
+  localStorage.removeItem("google-carnet-retour");
+  document.getElementById("t").textContent = !etat ? "Rien ici. · Nothing here."
+    : p.get("access_token") ? "C'est fait. Tu peux fermer cette fenêtre. · Done. You can close this window."
+    : "Carnet n'est pas connecté. · Carnet is not connected.";
+  if (etat) window.close();
+}
+</script>
+</body>
+</html>
