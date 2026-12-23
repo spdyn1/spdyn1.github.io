@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 19,
+  "versionName": "0.4.11",
+  "date": "2026-12-23",
+  "notes": "💾 Enregistrer : le fichier de transfert peut aller dans Téléchargements, pour le copier par câble. Il est supprimé quand tu fermes la fenêtre.",
+  "notes_en": "💾 Save: the transfer file can go to Downloads, to copy it by cable. It is deleted when you close the window."
+ },
+ {
   "versionCode": 18,
   "versionName": "0.4.10",
   "date": "2026-12-23",
