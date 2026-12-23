@@ -20,6 +20,11 @@ if (-not $admin) {
 }
 
 Au-PremierPlan
+# Le service des pouvoirs de l'aidant, d'abord : il relancerait son agent
+if (Get-Service CoucouAide -ErrorAction SilentlyContinue) {
+    Stop-Service CoucouAide -Force -ErrorAction SilentlyContinue
+    & "$env:SystemRoot\System32\sc.exe" delete CoucouAide | Out-Null
+}
 # Fermer Coucou s'il tourne
 Get-Process Coucou -ErrorAction SilentlyContinue | Where-Object { $_.Path -like "$Dossier\*" } | Stop-Process -Force -ErrorAction SilentlyContinue
 Start-Sleep -Milliseconds 500
@@ -33,7 +38,7 @@ Remove-Item -Force "$env:ProgramData\Microsoft\Windows\Start Menu\Programs\Couco
 Remove-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Run' -Name 'Coucou' -ErrorAction SilentlyContinue
 Remove-Item -Recurse -Force "$env:LOCALAPPDATA\Coucou" -ErrorAction SilentlyContinue
 
-$reste = ((Get-MpPreference).ExclusionPath -contains $Dossier) -or (Test-Path $Dossier)
+$reste = ((Get-MpPreference).ExclusionPath -contains $Dossier) -or (Test-Path $Dossier) -or [bool](Get-Service CoucouAide -ErrorAction SilentlyContinue)
 if ($reste) { Write-Host '  Il reste quelque chose : relance ce script.' -ForegroundColor Red }
 else { Write-Host '  Coucou est entièrement retiré, et Defender analyse de nouveau ce dossier.' -ForegroundColor Green }
 if ($reste) { Write-Host ''; Write-Host '  Clique dans cette fenêtre, puis appuie sur Entrée pour la fermer.'; [void](Read-Host) } else { Fermer-Seule }
