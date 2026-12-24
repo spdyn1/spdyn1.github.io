@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 4,
+  "versionName": "0.3.0",
+  "date": "2026-12-24",
+  "notes": "Mosaïque des chaînes en couleurs, avec un cadre jaune sur la dernière choisie. L'aide s'affiche bien quand on l'ouvre",
+  "notes_en": "Colourful channel mosaic, with a yellow frame on the last one chosen. Help now scrolls into view when opened"
+ },
+ {
   "versionCode": 3,
   "versionName": "0.2.1",
   "date": "2026-12-23",
