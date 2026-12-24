@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 6,
+  "versionName": "0.5.0",
+  "date": "2026-12-24",
+  "notes": "Nouveau : « En ce moment » montre l'image, le titre et les horaires de l'émission sur la dernière chaîne demandée à distance. Touche l'image pour l'agrandir. La mosaïque indique aussi ce qui passe sur chaque chaîne.",
+  "notes_en": "New: “On now” shows the picture, title and times of the programme on the last channel picked from afar. Tap the picture to enlarge it. The mosaic also shows what is on each channel."
+ },
+ {
   "versionCode": 5,
   "versionName": "0.4.0",
   "date": "2026-12-24",
