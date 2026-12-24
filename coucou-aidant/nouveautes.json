@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 20,
+  "versionName": "0.5.0",
+  "date": "2026-12-24",
+  "notes": "Nouvelle adresse : Coucou Aidant passe sur coucou.cedillapps.com, avec sa propre page de connexion. Cette version s'installe à côté de l'ancienne : appaire de nouveau tes appareils, puis désinstalle l'ancienne.",
+  "notes_en": "New address: Coucou Aidant moves to coucou.cedillapps.com, with its own sign-in page. This version installs next to the old one: pair your devices again, then uninstall the old one."
+ },
+ {
   "versionCode": 19,
   "versionName": "0.4.11",
   "date": "2026-12-23",
