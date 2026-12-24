@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 29,
+  "versionName": "0.5.0",
+  "date": "2026-12-24",
+  "notes": "Nouvelle adresse : Coucou passe sur son propre serveur, coucou.cedillapps.com. Cette version s'installe à côté de l'ancienne : appaire de nouveau tes appareils, puis désinstalle l'ancienne.",
+  "notes_en": "New address: Coucou moves to its own server, coucou.cedillapps.com. This version installs next to the old one: pair your devices again, then uninstall the old one."
+ },
+ {
   "versionCode": 28,
   "versionName": "0.4.11",
   "date": "2026-12-23",
