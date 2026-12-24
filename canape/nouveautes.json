@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 9,
+  "versionName": "0.7.1",
+  "date": "2026-12-24",
+  "notes": "L'image du direct marche aussi sur BFM TV. La dernière chaîne choisie n'est plus oubliée.",
+  "notes_en": "The live picture now works on BFM TV too. The last channel picked is no longer forgotten."
+ },
+ {
   "versionCode": 8,
   "versionName": "0.7.0",
   "date": "2026-12-24",
