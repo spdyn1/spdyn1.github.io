@@ -1,2 +1,2 @@
-6f8e97200cc00891de26606508ee7ed70499b24f1a57aec4c29c812e63b8abd8338e4f3aeebc0aec764efe3593a5cdff14332a9d7d25aaf2263d2c324fd05b0b
-{"produit":"coucou-windows","version":"0.6.1","sha256":"bbdef3bb776cb6181764b7f4cb37b5cb30f1a59722afa6aba1dd09cfbf2ac820","taille":4476206}
+6f383d48469cc8b3fd5b0218831abe9b28f8503bd5ea464960f96dedb79c8bfcfa45c8a4cc2c3c6343cc539ff119e8ab5ef2c9b119cffb824130fecdd144c00b
+{"produit":"coucou-windows","version":"0.7.0","sha256":"879ca076d13bb173e5af911a1a50f30aa54593cfaffd9c5b8ee115597e0ed235","taille":4482430}
