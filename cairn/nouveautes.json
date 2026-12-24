@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 46,
+  "versionName": "0.8.16",
+  "date": "2026-12-24",
+  "notes": "Le bouton « Aide à distance » ouvre le nouveau Coucou.",
+  "notes_en": "The \"Remote help\" button opens the new Coucou."
+ },
+ {
   "versionCode": 45,
   "versionName": "0.8.15",
   "date": "2026-12-17",
