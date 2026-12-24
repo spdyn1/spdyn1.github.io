@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 7,
+  "versionName": "0.6.0",
+  "date": "2026-12-24",
+  "notes": "La mosaïque montre l'image de l'émission en cours sur chaque chaîne. Les images sont légères et restent sur le téléphone tant que l'émission dure.",
+  "notes_en": "The mosaic now shows a picture of the programme on each channel. Pictures are light and stay on the phone while the programme lasts."
+ },
+ {
   "versionCode": 6,
   "versionName": "0.5.0",
   "date": "2026-12-24",
