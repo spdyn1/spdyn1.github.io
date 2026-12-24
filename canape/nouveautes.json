@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 8,
+  "versionName": "0.7.0",
+  "date": "2026-12-24",
+  "notes": "Sur Arte, « En ce moment » montre une vraie image du direct, renouvelée toutes les 30 secondes.",
+  "notes_en": "On Arte, “On now” shows a real live picture, renewed every 30 seconds."
+ },
+ {
   "versionCode": 7,
   "versionName": "0.6.0",
   "date": "2026-12-24",
