@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 5,
+  "versionName": "0.4.0",
+  "date": "2026-12-24",
+  "notes": "Menus de la télé : guide, replay et applis. Revenir à une chaîne marche maintenant depuis n'importe quel menu",
+  "notes_en": "TV menus: guide, replay and apps. Going back to a channel now works from any menu"
+ },
+ {
   "versionCode": 4,
   "versionName": "0.3.0",
   "date": "2026-12-24",
