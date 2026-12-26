@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 30,
+  "versionName": "0.5.1",
+  "date": "2026-12-26",
+  "notes": "Sur un téléphone lent ou qui vient de démarrer, un appel sans code pouvait s'arrêter sur « Annulé » : le partage d'écran est maintenant relancé tout seul.",
+  "notes_en": "On a slow or freshly started phone, a call without a code could stop at “Cancelled”: screen sharing now restarts by itself."
+ },
+ {
   "versionCode": 29,
   "versionName": "0.5.0",
   "date": "2026-12-24",
