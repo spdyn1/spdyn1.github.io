@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 11,
+  "versionName": "0.7.3",
+  "date": "2026-12-26",
+  "notes": "Allumer et Éteindre agissent maintenant aussi sur la télé, pas seulement sur le boîtier.",
+  "notes_en": "On and Off now act on the TV too, not just the box."
+ },
+ {
   "versionCode": 10,
   "versionName": "0.7.2",
   "date": "2026-12-24",
