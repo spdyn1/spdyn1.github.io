@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 20,
+  "versionName": "0.8.8",
+  "date": "2026-12-27",
+  "notes": "Voir le salon : caméra de la chambre en plus ; l'aide en parle.",
+  "notes_en": "See the living room: bedroom camera added; help updated."
+ },
+ {
   "versionCode": 19,
   "versionName": "0.8.7",
   "date": "2026-12-27",
