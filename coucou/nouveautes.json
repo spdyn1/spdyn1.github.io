@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 34,
+  "versionName": "0.5.5",
+  "date": "2026-12-27",
+  "notes": "« Couper » dans la notification demande confirmation.",
+  "notes_en": "Turning calls off from the notification now asks for confirmation."
+ },
+ {
   "versionCode": 33,
   "versionName": "0.5.4",
   "date": "2026-12-27",
@@ -201,12 +208,5 @@
   "date": "2026-11-22",
   "notes": "Protection contre les arnaques : bandeau d'avertissement bien visible et écran plein cadre « Connais-tu cette personne ? » avant tout partage d'écran.",
   "notes_en": "Scam protection: a clear warning banner and a full-screen \"Do you know this person?\" check before any screen sharing."
- },
- {
-  "versionCode": 3,
-  "versionName": "0.2.1",
-  "date": "2026-11-22",
-  "notes": "APK deux fois plus léger (24 Mo au lieu de 48) : processeurs ARM uniquement.",
-  "notes_en": "Half-size APK (24 MB instead of 48): ARM processors only."
  }
 ]

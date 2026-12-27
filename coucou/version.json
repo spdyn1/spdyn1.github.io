@@ -1,1 +1,1 @@
-{"versionCode": 33, "versionName": "0.5.4", "notes": "La saisie à distance n'abîme plus le texte ni les mots de passe.", "notes_en": "Remote typing no longer garbles text or passwords.", "apk": "Coucou.apk", "sha256": "950d826a579e5a3f5f46eab62900004b9b398a9791b6b5ad053e4a15504699eb"}
+{"versionCode": 34, "versionName": "0.5.5", "notes": "« Couper » dans la notification demande confirmation.", "notes_en": "Turning calls off from the notification now asks for confirmation.", "apk": "Coucou.apk", "sha256": "2da4d10fb250b79954bdc8157cfa4329b155dcd25ab8cd90b793dece25f3a5a3"}
