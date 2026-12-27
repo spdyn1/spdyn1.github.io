@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 33,
+  "versionName": "0.5.4",
+  "date": "2026-12-27",
+  "notes": "La saisie à distance n'abîme plus le texte ni les mots de passe.",
+  "notes_en": "Remote typing no longer garbles text or passwords."
+ },
+ {
   "versionCode": 32,
   "versionName": "0.5.3",
   "date": "2026-12-27",
@@ -201,12 +208,5 @@
   "date": "2026-11-22",
   "notes": "APK deux fois plus léger (24 Mo au lieu de 48) : processeurs ARM uniquement.",
   "notes_en": "Half-size APK (24 MB instead of 48): ARM processors only."
- },
- {
-  "versionCode": 2,
-  "versionName": "0.2.0",
-  "date": "2026-11-22",
-  "notes": "Première version publique : partage d'écran et contrôle à distance par code à usage unique, visionneuse web, avis de mise à jour.",
-  "notes_en": "First public version: screen sharing and remote control with a one-time code, web viewer, update notice."
  }
 ]
