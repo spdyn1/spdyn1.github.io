@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 19,
+  "versionName": "0.8.7",
+  "date": "2026-12-27",
+  "notes": "La caméra se met en pause après 5 minutes sans toucher ; en cas de panne, un écran clair qui ne montre plus le lien.",
+  "notes_en": "The camera pauses after 5 minutes without a touch; if the relay is down, a clear screen that no longer shows the link."
+ },
+ {
   "versionCode": 18,
   "versionName": "0.8.6",
   "date": "2026-12-27",
