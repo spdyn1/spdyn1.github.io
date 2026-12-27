@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 21,
+  "versionName": "0.8.9",
+  "date": "2026-12-27",
+  "notes": "Avec un texte très agrandi, les boutons grandissent au lieu de le rogner ; le lecteur d'écran annonce les rubriques.",
+  "notes_en": "With very large text, buttons grow instead of clipping it; the screen reader announces the folding sections."
+ },
+ {
   "versionCode": 20,
   "versionName": "0.8.8",
   "date": "2026-12-27",
