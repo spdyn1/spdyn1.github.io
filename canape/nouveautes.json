@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 17,
+  "versionName": "0.8.5",
+  "date": "2026-12-27",
+  "notes": "Appareils connectés : voir et fermer les sessions. « Oublier » déconnecte vraiment.",
+  "notes_en": "Connected devices: see and close sessions. “Forget” now really signs out."
+ },
+ {
   "versionCode": 16,
   "versionName": "0.8.4",
   "date": "2026-12-27",
