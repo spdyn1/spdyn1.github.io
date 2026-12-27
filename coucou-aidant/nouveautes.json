@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 24,
+  "versionName": "0.5.4",
+  "date": "2026-12-27",
+  "notes": "Les messages du téléphone aidé s'affichent dans ta langue.",
+  "notes_en": "Messages from the helped phone are shown in your language."
+ },
+ {
   "versionCode": 23,
   "versionName": "0.5.3",
   "date": "2026-12-27",
