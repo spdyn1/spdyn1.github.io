@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 31,
+  "versionName": "0.5.2",
+  "date": "2026-12-27",
+  "notes": "Plus sûr : une autre appli du téléphone ne peut plus détourner le partage d'écran. Consigne précisée : toucher « Commencer » ou « Partager l'écran ».",
+  "notes_en": "Safer: another app on the phone can no longer redirect screen sharing. Clearer instructions: touch “Start” or “Share screen”."
+ },
+ {
   "versionCode": 30,
   "versionName": "0.5.1",
   "date": "2026-12-26",
