@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 16,
+  "versionName": "0.8.4",
+  "date": "2026-12-27",
+  "notes": "Aide corrigée : le son n'est pas plafonné, et un accès complet peut valider un achat avec OK.",
+  "notes_en": "Help fixed: the sound is not capped, and full access can confirm a purchase with OK."
+ },
+ {
   "versionCode": 15,
   "versionName": "0.8.3",
   "date": "2026-12-27",
