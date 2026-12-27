@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 18,
+  "versionName": "0.8.6",
+  "date": "2026-12-27",
+  "notes": "Nouvel appareil sur ton accès : une alerte. Widget et tuile : deux touchers pour éteindre. Le bouton du son suit.",
+  "notes_en": "Alert when a new device connects. Widget and tile: tap twice to turn off. The sound button now stays in step."
+ },
+ {
   "versionCode": 17,
   "versionName": "0.8.5",
   "date": "2026-12-27",
