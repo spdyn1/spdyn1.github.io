@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 23,
+  "versionName": "0.5.3",
+  "date": "2026-12-27",
+  "notes": "Appairer un second appareil au même nom demande : remplacer, ou garder les deux.",
+  "notes_en": "Pairing a second device with the same name now asks: replace, or keep both."
+ },
+ {
   "versionCode": 22,
   "versionName": "0.5.2",
   "date": "2026-12-27",
