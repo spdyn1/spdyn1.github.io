@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 15,
+  "versionName": "0.8.3",
+  "date": "2026-12-27",
+  "notes": "La mise à jour est annoncée dès l'ouverture ; après « Rechercher », l'écran remonte jusqu'au bouton.",
+  "notes_en": "Updates are announced as soon as the app opens; after checking, the screen scrolls up to the button."
+ },
+ {
   "versionCode": 14,
   "versionName": "0.8.2",
   "date": "2026-12-27",
