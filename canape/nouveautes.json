@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 12,
+  "versionName": "0.8.0",
+  "date": "2026-12-27",
+  "notes": "Voir le salon : la caméra en direct dans l'appli, pour les accès autorisés.",
+  "notes_en": "See the living room: the live camera inside the app, for allowed accesses."
+ },
+ {
   "versionCode": 11,
   "versionName": "0.7.3",
   "date": "2026-12-26",
