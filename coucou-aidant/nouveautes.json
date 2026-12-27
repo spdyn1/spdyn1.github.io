@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 22,
+  "versionName": "0.5.2",
+  "date": "2026-12-27",
+  "notes": "Même version que Coucou ; consignes précisées : « Commencer » ou « Partager l'écran ».",
+  "notes_en": "Same version as Coucou; clearer instructions: “Start” or “Share screen”."
+ },
+ {
   "versionCode": 21,
   "versionName": "0.5.1",
   "date": "2026-12-26",
