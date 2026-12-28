@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 9,
+  "versionName": "0.4.0",
+  "date": "2026-12-28",
+  "notes": "🔧 Ma voiture : avec un adaptateur OBD Bluetooth, données moteur, défauts et trajet enregistré. Alerte vocale en cas de dépassement de la limite de vitesse.",
+  "notes_en": "🔧 My car: with a Bluetooth OBD adapter, engine data, fault codes and trip recording. Voice alert when you exceed the speed limit."
+ },
+ {
   "versionCode": 8,
   "versionName": "0.3.2",
   "date": "2026-12-17",
