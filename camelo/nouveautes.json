@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 12,
+  "versionName": "0.6.1",
+  "date": "2026-12-29",
+  "notes": "Flèche ▾ à droite de Départ et Arrivée : tes 10 derniers lieux. Autour de toi, les stations fermées à ton arrivée passent en fin de liste.",
+  "notes_en": "▾ arrow on the right of From and To: your last 10 places. Around you, stations closed when you get there go to the end of the list."
+ },
+ {
   "versionCode": 11,
   "versionName": "0.6.0",
   "date": "2026-12-29",
