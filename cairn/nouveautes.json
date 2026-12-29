@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 47,
+  "versionName": "0.8.17",
+  "date": "2026-12-29",
+  "notes": "Poignée des paires : une barre au bord droit, par-dessus toutes les applis. Glisse-la vers la gauche, tes paires s'affichent en grosses tuiles, un appui ouvre celle que tu veux. Appui long sur la barre pour choisir sa hauteur. À allumer dans Réglages → Système → Poignée des paires.",
+  "notes_en": "Pairs handle: a bar on the right edge, over every app. Swipe it to the left, your app pairs appear as big tiles, tap one to open it. Hold the bar to choose its height. Turn it on in Settings → System → Pairs handle."
+ },
+ {
   "versionCode": 46,
   "versionName": "0.8.16",
   "date": "2026-12-24",
