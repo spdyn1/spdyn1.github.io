@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 11,
+  "versionName": "0.6.0",
+  "date": "2026-12-29",
+  "notes": "Départ et arrivée vides : Camelo montre les stations autour de toi, la moins chère d'abord, carburant de l'aller-retour compris.",
+  "notes_en": "From and To both empty: Camelo shows the stations around you, cheapest first, fuel for the round trip included."
+ },
+ {
   "versionCode": 10,
   "versionName": "0.5.0",
   "date": "2026-12-29",
