@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 19,
+  "versionName": "0.8.6",
+  "date": "2026-12-29",
+  "notes": "La tuile « Paiement LCL » devient « € » : choix entre le paiement mobile CA et LCL. Sur Android 17, l'accueil n'annonce plus à tort le débogage USB comme désactivé.",
+  "notes_en": "The “Paiement LCL” tile becomes “€”: choose between CA and LCL mobile payment. On Android 17, the home screen no longer wrongly reports USB debugging as off."
+ },
+ {
   "versionCode": 18,
   "versionName": "0.8.5",
   "date": "2026-12-29",
