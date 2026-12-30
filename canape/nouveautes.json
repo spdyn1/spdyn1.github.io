@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 22,
+  "versionName": "0.9.0",
+  "date": "2026-12-30",
+  "notes": "Nouveau : « Envoyer sur la télé ». Colle le lien d'une photo, d'une vidéo ou de YouTube, ou partage-le vers Canapé : il s'affiche sur la télé. « Arrêter » remet la chaîne d'avant.",
+  "notes_en": "New: “Send to the TV”. Paste a link to a photo, a video or YouTube, or share it to Canapé: it shows on the TV. “Stop” brings the previous channel back."
+ },
+ {
   "versionCode": 21,
   "versionName": "0.8.9",
   "date": "2026-12-27",
