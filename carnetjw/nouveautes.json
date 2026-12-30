@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 208,
+  "versionName": "1.0.108",
+  "date": "2026-12-30",
+  "notes": "Nouveau : 🧭 Ligne du temps (note ⋮) : ta note en carte, étape par étape, à parcourir du doigt. « Replier d'un niveau » remonte au parent quand il n'y a rien à replier.",
+  "notes_en": "New: 🧭 Storyline (note ⋮): your note as a map, stage by stage, to explore with a finger. \"Collapse one level\" goes up to the parent when there is nothing to collapse."
+ },
+ {
   "versionCode": 207,
   "versionName": "1.0.107",
   "date": "2026-12-24",
@@ -201,12 +208,5 @@
   "date": "2026-12-04",
   "notes": "Import d'une publication entière : notes numérotées dans l'ordre du sommaire (01 · titre).",
   "notes_en": "Importing a whole publication: notes are numbered in table-of-contents order (01 · title)."
- },
- {
-  "versionCode": 178,
-  "versionName": "1.0.78",
-  "date": "2026-12-04",
-  "notes": "Filtre : ⏸ et ▶ gardent votre place à l'écran, les parents repliés se déplient le temps de la pause, et « Voir dans la note » (touchez N2) y mène en un geste.",
-  "notes_en": "Filter: ⏸ and ▶ keep your place on screen, folded parents unfold during the pause, and “View in the note” (tap N2) takes you there in one tap."
  }
 ]
