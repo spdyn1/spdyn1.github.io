@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 25,
+  "versionName": "0.12.0",
+  "date": "2026-12-30",
+  "notes": "Nouveau : envoie une photo de ton téléphone sur la télé. Choisis-la dans « Envoyer sur la télé », ou partage-la vers Canapé depuis la galerie. Elle part réduite, sans le lieu de prise de vue, et n'est pas gardée.",
+  "notes_en": "New: send a photo from your phone to the TV. Pick it in “Send to the TV”, or share it to Canapé from the gallery. It is made smaller, leaves without its location and is not kept."
+ },
+ {
   "versionCode": 24,
   "versionName": "0.11.0",
   "date": "2026-12-30",
