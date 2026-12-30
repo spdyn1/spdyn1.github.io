@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 209,
+  "versionName": "1.0.109",
+  "date": "2026-12-30",
+  "notes": "Ligne du temps : les versets cités s'affichent en entier dans le volet du bas, à agrandir en le tirant vers le haut ; photos en vignettes avec leurs calques. Photo en grand : les calques un à un, en touchant à droite ou à gauche. Heure et boutons d'Android lisibles en thème clair dans la carte et la frise.",
+  "notes_en": "Storyline: quoted verses shown in full in the bottom panel, drag it up to enlarge it; photos as thumbnails with their overlays. Full-size photo: overlays one by one, by tapping right or left. Android's clock and buttons readable with the light theme in the map and the Gantt chart."
+ },
+ {
   "versionCode": 208,
   "versionName": "1.0.108",
   "date": "2026-12-30",
@@ -201,12 +208,5 @@
   "date": "2026-12-04",
   "notes": "Aide : l'import d'une publication entière numérote les notes dans l'ordre du sommaire.",
   "notes_en": "Help: importing a whole publication numbers the notes in table-of-contents order."
- },
- {
-  "versionCode": 179,
-  "versionName": "1.0.79",
-  "date": "2026-12-04",
-  "notes": "Import d'une publication entière : notes numérotées dans l'ordre du sommaire (01 · titre).",
-  "notes_en": "Importing a whole publication: notes are numbered in table-of-contents order (01 · title)."
  }
 ]
