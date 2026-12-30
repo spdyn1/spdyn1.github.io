@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 211,
+  "versionName": "1.0.111",
+  "date": "2026-12-30",
+  "notes": "Ligne du temps : couleur, info-bulle et déplacement des nœuds depuis le volet du bas (⋮). Tourner le téléphone ne fait plus perdre l'info-bulle en cours d'écriture.",
+  "notes_en": "Storyline: color, tooltip and moving nodes from the bottom panel (⋮). Turning the phone no longer loses the tooltip being written."
+ },
+ {
   "versionCode": 210,
   "versionName": "1.0.110",
   "date": "2026-12-30",
@@ -201,12 +208,5 @@
   "date": "2026-12-05",
   "notes": "Recherche de notes : « expression exacte » entre guillemets (aussi avec t:). Recherche dans la Bible : si rien n'est trouvé, les mots de 5 lettres ou plus sont pris à une lettre près (résultats approchés) ; les expressions exactes suivent les mêmes règles que sur l'ordinateur ; le nombre total de versets trouvés est affiché.",
   "notes_en": "Note search: “exact phrase” in quotes (also with t:). Bible search: if nothing is found, words of 5 letters or more are taken to within one letter (approximate results); exact phrases follow the same rules as on the computer; the total number of verses found is shown."
- },
- {
-  "versionCode": 181,
-  "versionName": "1.0.81",
-  "date": "2026-12-05",
-  "notes": "Chercher et remplacer : expressions régulières (.*) et boutons ↵ ⇥ pour les retours à la ligne et tabulations. Recherche de notes : « t: mot » cherche dans les titres seulement ; les notes dont le titre contient les mots viennent en premier, puis les autres, de la plus récemment modifiée à la plus ancienne (comme sur l'ordinateur).",
-  "notes_en": "Find and replace: regular expressions (.*) and ↵ ⇥ buttons for line breaks and tabs. Note search: “t: word” searches titles only; notes whose title contains the words come first, then the others, from the most recently modified to the oldest (as on the computer)."
  }
 ]
