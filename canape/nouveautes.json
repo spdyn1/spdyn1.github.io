@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 24,
+  "versionName": "0.11.0",
+  "date": "2026-12-30",
+  "notes": "Nouveau : l'écran « Envoyer sur la télé » garde tes 20 derniers envois, visibles par toi seulement. Renvoie-les d'un appui, ou reprends une vidéo là où elle s'est arrêtée.",
+  "notes_en": "New: the “Send to the TV” screen keeps your last 20 items, visible to you only. Send them again with one tap, or resume a video where it stopped."
+ },
+ {
   "versionCode": 23,
   "versionName": "0.10.0",
   "date": "2026-12-30",
