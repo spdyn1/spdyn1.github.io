@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 23,
+  "versionName": "0.10.0",
+  "date": "2026-12-30",
+  "notes": "Nouveau : un lecteur pour les vidéos envoyées sur la télé. Pause, 30 secondes en arrière ou en avant, retour au début, et une barre pour aller à un moment précis. Les liens de partage jw.org passent aussi.",
+  "notes_en": "New: a player for videos sent to the TV. Pause, 30 seconds back or forward, start over, and a bar to jump to any moment. jw.org share links work too."
+ },
+ {
   "versionCode": 22,
   "versionName": "0.9.0",
   "date": "2026-12-30",
