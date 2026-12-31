@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Carnet"><meta name="theme-color" content="#1e1e2e"><script>if("serviceWorker"in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js")</script>
 <title>Carnet</title>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjE4IDE4IDcyIDcyIj48cmVjdCB4PSIxOCIgeT0iMTgiIHdpZHRoPSI3MiIgaGVpZ2h0PSI3MiIgcng9IjE2IiBmaWxsPSIjMUUxRTJFIi8+PHBhdGggZmlsbD0iI0NCQTZGNyIgZD0iTTM0LDMwaDQwYTQsNCAwIDAgMSA0LDR2NDBhNCw0IDAgMCAxLTQsNGgtNDBhNCw0IDAgMCAxLTQtNHYtNDBhNCw0IDAgMCAxIDQtNHoiLz48cGF0aCBmaWxsPSIjMUUxRTJFIiBkPSJNMzgsMzhoMzJ2NWgtMzJ6Ii8+PHBhdGggZmlsbD0iIzg5QjRGQSIgZD0iTTQ0LDQ3aDI2djVoLTI2eiIvPjxwYXRoIGZpbGw9IiNBNkUzQTEiIGQ9Ik01MCw1NmgyMHY1aC0yMHoiLz48cGF0aCBmaWxsPSIjRkFCMzg3IiBkPSJNNDQsNjVoMjZ2NWgtMjZ6Ii8+PC9zdmc+">
 <style>
@@ -625,7 +626,7 @@ kbd { background: var(--mantle); border: 1px solid var(--surface1); border-radiu
 <body>
 <nav id="side">
   <div id="poignee" data-it="side.poignee"></div>
-  <h1>Carnet</h1>
+  <a class="versoutils" href="https://outils.cedillapps.com/" hidden>← Mes outils</a><h1>Carnet</h1>
   <div class="actions">
     <button id="newNote" data-i="side.new"></button>
     <button id="importBtn" data-it="side.import.t" data-i="side.import"></button>
@@ -648,7 +649,7 @@ kbd { background: var(--mantle); border: 1px solid var(--surface1); border-radiu
     <label class="langue"><span data-i="side.langue"></span> : <select id="choixLangue"></select></label></div>
 </nav>
 <main id="main">
-  <div id="bar">
+  <div id="bar"><a class="versoutils" href="https://outils.cedillapps.com/" hidden>← Mes outils</a>
     <button id="toggleSide" data-it="bar.panneau">☰</button>
     <span class="sep"></span>
     <button id="undo" data-it="bar.undo">↶</button>
@@ -908,7 +909,7 @@ kbd { background: var(--mantle); border: 1px solid var(--surface1); border-radiu
   <div class="btns"><button onclick="this.closest('dialog').close()" data-i="dlg.annuler"></button><button id="remplOk"></button></div></dialog>
 
 <dialog id="helpDlg">
-  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 329 · commit 3c335c9 · construit le 30/12/2026 18:38">v329 · 30 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
+  <div id="helpTete"><h2 data-i="help.titre"></h2><span id="aideVersion" title="Carnet — éditeur · version 329 · commit 3c335c9 · construit le 31/12/2026 15:35">v329 · 31 déc. 2026</span><input id="aideFiltre" type="search" autocomplete="off" data-ip="help.filtre"></div>
   <nav id="aideNav"></nav>
   <div id="helpCorps">
   <table class="help">
@@ -11272,3 +11273,5 @@ rappelSauvegarde();
 </script>
 </body>
 </html>
+<style>.versoutils{display:inline-block;flex:none;font:700 17px/1.5 system-ui,sans-serif;border-radius:14px;padding:.6rem 1.1rem;margin-bottom:4px;background:#282b3e;color:#f4f1e8;box-shadow:0 4px 0 #04050a;text-decoration:none;transition:transform .08s,box-shadow .08s,filter .15s}.versoutils[hidden]{display:none}.versoutils:hover{filter:brightness(1.1)}.versoutils:active{transform:translateY(3px);box-shadow:0 1px 0 #04050a}.versoutils:focus-visible{outline:3px solid #f4f1e8;outline-offset:3px}@media(prefers-reduced-motion:reduce){.versoutils{transition:none}}#side .versoutils{align-self:flex-start;margin:12px 16px 0}#bar .versoutils{order:-1}#side:not(.cache)~#main .versoutils{display:none}</style>
+<script>if(location.hash==='#outils')sessionStorage.outils=1;for(const a of document.querySelectorAll('.versoutils'))a.hidden=!sessionStorage.outils;for(const a of document.querySelectorAll('.versoutils'))a.onclick=async e=>{e.preventDefault();const vers=e.currentTarget.href;let reste=false;try{clearTimeout(saveTimer);Stockage.sauver(store);if(Stockage.enLigne){for(let i=0;i<100&&Stockage.enCours;i++)await new Promise(r=>setTimeout(r,100));const c=Stockage.changements(store);reste=!!(Stockage.enCours||c.modifiees.length||c.supprimees.length)}else await NotesIDB.attendre()}catch(x){reste=true}if(!reste||confirm('Des changements ne sont pas enregistrés. Quitter quand même ?'))location.href=vers};</script>

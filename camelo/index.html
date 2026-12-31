@@ -17,11 +17,14 @@
 </head>
 <body>
 <main>
+<a id="versoutils" href="https://outils.cedillapps.com/" hidden>← Mes outils</a>
   <h1>🐪 Camelo</h1>
   <p>Le plein le moins cher devant toi sur la route, détour compris : tu donnes ta destination et ton autonomie, Camelo compare les prix officiels des stations sur ton trajet et te dit où t'arrêter. Version <span id="version">0.6.1</span>.</p>
   <a class="bouton" href="Camelo.apk">Télécharger l'APK</a>
   <p>Prix officiels de prix-carburants.gouv.fr, en France seulement. Camelo signale lui-même chaque nouvelle version.</p>
   <div class="qr"><img src="qr.svg" alt="QR code"><p>spdyn1.github.io/camelo/</p></div>
 </main>
+<style>#versoutils{display:inline-block;flex:none;font:700 17px/1.5 system-ui,sans-serif;border-radius:14px;padding:.6rem 1.1rem;margin-bottom:4px;background:#282b3e;color:#f4f1e8;box-shadow:0 4px 0 #04050a;text-decoration:none;transition:transform .08s,box-shadow .08s,filter .15s}#versoutils[hidden]{display:none}#versoutils:hover{filter:brightness(1.1)}#versoutils:active{transform:translateY(3px);box-shadow:0 1px 0 #04050a}#versoutils:focus-visible{outline:3px solid #f4f1e8;outline-offset:3px}@media(prefers-reduced-motion:reduce){#versoutils{transition:none}}</style>
+<script>if(location.hash==='#outils')sessionStorage.outils=1;document.getElementById('versoutils').hidden=!sessionStorage.outils;</script>
 </body>
 </html>
