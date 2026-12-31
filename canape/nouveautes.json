@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 29,
+  "versionName": "0.15.1",
+  "date": "2026-12-31",
+  "notes": "Mise à jour par le navigateur : Play Protect ne bloque plus Canapé.",
+  "notes_en": "Updates now go through your browser: Play Protect no longer blocks Canapé."
+ },
+ {
   "versionCode": 28,
   "versionName": "0.15.0",
   "date": "2026-12-31",
