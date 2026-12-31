@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 36,
+  "versionName": "0.5.7",
+  "date": "2026-12-31",
+  "notes": "Version de contrôle : aucun changement, pour vérifier que la mise à jour s'installe bien.",
+  "notes_en": "Check release: no changes, to verify that updating works properly."
+ },
+ {
   "versionCode": 35,
   "versionName": "0.5.6",
   "date": "2026-12-31",
@@ -201,12 +208,5 @@
   "date": "2026-11-22",
   "notes": "Coucou : nouveau nom, nouvelle icône, aide au déblocage des paramètres restreints (Android 13+).",
   "notes_en": "Coucou: new name, new icon, help for unlocking restricted settings (Android 13+)."
- },
- {
-  "versionCode": 6,
-  "versionName": "0.2.4",
-  "date": "2026-11-22",
-  "notes": "Aide au déblocage des paramètres restreints (Android 13+) : le message d'Android est expliqué.",
-  "notes_en": "Help for unlocking restricted settings (Android 13+): Android's message is now explained."
  }
 ]
