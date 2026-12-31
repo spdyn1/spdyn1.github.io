@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 28,
+  "versionName": "0.15.0",
+  "date": "2026-12-31",
+  "notes": "Réunion Zoom : choisis le nom de la télé que voient les autres participants, aussi pour « Mes réunions ». ✏️ change le titre d'une réunion.",
+  "notes_en": "Zoom meeting: choose the TV's name as the other participants see it, also for “My meetings”. ✏️ changes a meeting's title."
+ },
+ {
   "versionCode": 27,
   "versionName": "0.14.0",
   "date": "2026-12-31",
