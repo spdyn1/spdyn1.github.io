@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 37,
+  "versionName": "0.5.8",
+  "date": "2026-12-31",
+  "notes": "Version de contrôle : aucun changement, pour vérifier que la mise à jour s'installe bien.",
+  "notes_en": "Check release: no changes, to verify that updating works properly."
+ },
+ {
   "versionCode": 36,
   "versionName": "0.5.7",
   "date": "2026-12-31",
@@ -201,12 +208,5 @@
   "date": "2026-11-22",
   "notes": "Demande d'accord : le nom de ton aidant s'affiche avant qu'il voie ton écran, tu peux refuser. Le partage s'arrête tout seul si ton aidant ne répond plus.",
   "notes_en": "Approval prompt: your helper's name is shown before they see your screen, and you can refuse. Sharing stops automatically if your helper stops responding."
- },
- {
-  "versionCode": 7,
-  "versionName": "0.3.0",
-  "date": "2026-11-22",
-  "notes": "Coucou : nouveau nom, nouvelle icône, aide au déblocage des paramètres restreints (Android 13+).",
-  "notes_en": "Coucou: new name, new icon, help for unlocking restricted settings (Android 13+)."
  }
 ]
