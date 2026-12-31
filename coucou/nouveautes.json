@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 35,
+  "versionName": "0.5.6",
+  "date": "2026-12-31",
+  "notes": "Pendant l'aide, le bandeau « voit ton écran » est plus fin et son bouton « Arrêter » reste lisible en gros texte.",
+  "notes_en": "During help, the “sees your screen” banner is slimmer and its “Stop” button stays readable with large text."
+ },
+ {
   "versionCode": 34,
   "versionName": "0.5.5",
   "date": "2026-12-27",
@@ -201,12 +208,5 @@
   "date": "2026-11-22",
   "notes": "Aide au déblocage des paramètres restreints (Android 13+) : le message d'Android est expliqué.",
   "notes_en": "Help for unlocking restricted settings (Android 13+): Android's message is now explained."
- },
- {
-  "versionCode": 5,
-  "versionName": "0.2.3",
-  "date": "2026-11-22",
-  "notes": "Protection contre les arnaques : bandeau d'avertissement bien visible et écran plein cadre « Connais-tu cette personne ? » avant tout partage d'écran.",
-  "notes_en": "Scam protection: a clear warning banner and a full-screen \"Do you know this person?\" check before any screen sharing."
  }
 ]
