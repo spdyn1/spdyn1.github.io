@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 27,
+  "versionName": "0.14.0",
+  "date": "2026-12-31",
+  "notes": "Réunion Zoom : colle un lien ou une invitation, la réunion s'ouvre sur la télé. Tes dernières réunions se rouvrent d'un appui.",
+  "notes_en": "Zoom meeting: paste a link or an invitation, the meeting opens on the TV. Your last meetings reopen with one tap."
+ },
+ {
   "versionCode": 26,
   "versionName": "0.13.0",
   "date": "2026-12-30",
