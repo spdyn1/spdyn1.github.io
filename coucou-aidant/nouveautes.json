@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 25,
+  "versionName": "0.5.6",
+  "date": "2026-12-31",
+  "notes": "Liste des appareils plus compacte, par ordre alphabétique, dernier appelé en vert. « Gérer » permet de renommer ou de retirer un appareil.",
+  "notes_en": "More compact device list, in alphabetical order, last called in green. “Manage” lets you rename or remove a device."
+ },
+ {
   "versionCode": 24,
   "versionName": "0.5.4",
   "date": "2026-12-27",
