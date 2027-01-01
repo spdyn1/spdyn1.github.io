@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 213,
+  "versionName": "1.0.113",
+  "date": "2027-01-01",
+  "notes": "CarnetJW : depuis une note, un lien peut viser un document de la bibliothèque, un de ses paragraphes ou des mots précis (⋯ → Lien vers une note… → Une publication…). Citer peut reprendre seulement les mots sélectionnés.",
+  "notes_en": "CarnetJW: from a note, a link can point to a library document, one of its paragraphs or precise words (⋯ → Link to a note… → A publication…). Citing can take only the selected words."
+ },
+ {
   "versionCode": 212,
   "versionName": "1.0.112",
   "date": "2027-01-01",
@@ -201,12 +208,5 @@
   "date": "2026-12-05",
   "notes": "Planifier : toucher à côté de la fenêtre ne la ferme plus (ta saisie n'est plus perdue). L'éditeur de bureau gère aussi les tâches répétées 🔁 et l'alerte des échéances.",
   "notes_en": "Schedule: tapping outside the window no longer closes it (your input is kept). The desktop editor now also handles repeating tasks 🔁 and the due date alert."
- },
- {
-  "versionCode": 183,
-  "versionName": "1.0.83",
-  "date": "2026-12-05",
-  "notes": "Tâches répétées 🔁 (Planifier → « Répéter tous les ») : passée à 🟩, la tâche repart à sa prochaine échéance. Alerte des échéances à l'ouverture de Carnet, réglable depuis le Suivi (⏰ Alerte…).",
-  "notes_en": "Repeating tasks 🔁 (Schedule → “Repeat every”): once marked 🟩, the task moves on to its next due date. Due date alert when Carnet opens, set from Tracking (⏰ Alert…)."
  }
 ]
