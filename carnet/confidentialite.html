@@ -89,7 +89,7 @@
       <li>Sur ton appareil ; avec l'éditeur en ligne, dans ton navigateur.</li>
       <li>Dans les fichiers de sauvegarde ou le dossier de synchro que tu choisis toi-même.</li>
       <li>Dans ton propre Google Drive ou ton propre Dropbox, à ton choix, seulement si tu actives la synchro entre appareils.</li>
-      <li>Si la sauvegarde d'Android est active sur ton téléphone, Android peut copier les données de l'appli dans ton compte Google. Cela se règle dans les paramètres du téléphone.</li>
+      <li>Si la sauvegarde d'Android est active sur ton téléphone, Android peut copier les données de l'appli dans ton compte Google (sauf si tu as chiffré la synchro : tes notes n'y vont plus). Cela se règle dans les paramètres du téléphone.</li>
     </ul>
   </section>
 
@@ -99,6 +99,7 @@
       <li><strong>Accès demandé :</strong> uniquement le dossier caché réservé à Carnet dans ton Google Drive (<code>drive.appdata</code>). Carnet ne peut voir aucun autre de tes fichiers.</li>
       <li><strong>Ce qui y est mis :</strong> tes notes, leurs dossiers et leurs photos, avec un identifiant tiré au hasard pour chaque appareil.</li>
       <li><strong>À quoi ça sert :</strong> uniquement à garder tes appareils d'accord entre eux.</li>
+      <li><strong>Chiffrement, si tu l'actives</strong> (Synchro entre appareils → Chiffrer) : notes et photos sont chiffrées sur ton appareil avant de partir, avec une phrase que personne d'autre ne connaît. Ni Google, ni Dropbox, ni l'auteur ne peuvent les lire, et personne ne peut retrouver la phrase. Restent visibles le nombre, la taille et la date des fichiers. Sans ce choix, les notes sont protégées par ton compte, mais pas chiffrées par Carnet.</li>
       <li><strong>Trajet :</strong> tes appareils échangent directement avec Google, par une connexion chiffrée. Rien ne passe par un serveur de l'auteur, et rien n'est vendu, partagé ni utilisé pour autre chose.</li>
       <li><strong>Autorisation :</strong> elle reste sur ton appareil, avec une empreinte du numéro de ton compte, pour refuser de mélanger deux comptes. Dans l'éditeur en ligne, elle dure environ une heure ; le navigateur retient aussi l'adresse de ton compte Google, pour te proposer le même la fois suivante. « Arrêter » efface tout cela.</li>
     </ul>
@@ -145,7 +146,8 @@
     <h2>Privacy (English)</h2>
     <p>Your notes are yours. The author of Carnet and CarnetJW does not receive them, cannot read them and keeps no copy. There are no ads, no analytics and no Carnet account.</p>
     <ul>
-      <li><strong>Where notes are stored:</strong> on your device (in your browser with the online editor), in the backup files or sync folder you choose, and in your own Google Drive or Dropbox, whichever you choose, only if you turn on sync between devices. If Android backup is on, Android may also copy the app's data to your Google account.</li>
+      <li><strong>Where notes are stored:</strong> on your device (in your browser with the online editor), in the backup files or sync folder you choose, and in your own Google Drive or Dropbox, whichever you choose, only if you turn on sync between devices. If Android backup is on, Android may also copy the app's data to your Google account (unless you encrypted sync: your notes then no longer go there).</li>
+      <li><strong>Encryption, if you turn it on</strong> (Sync between devices → Encrypt): notes and photos are encrypted on your device before they leave it, with a passphrase only you know. Neither Google, nor Dropbox, nor the author can read them, and nobody can recover the passphrase. The number, size and date of the files remain visible. Without it, your notes are protected by your account but not encrypted by Carnet.</li>
       <li><strong>Google Drive access:</strong> only the hidden folder reserved for Carnet (<code>drive.appdata</code>). Carnet cannot see any of your other files.</li>
       <li><strong>What is stored there:</strong> your notes, their folders and photos, and a random identifier for each device. It is used only to keep your devices in sync.</li>
       <li><strong>Transfer:</strong> your devices talk directly to Google over an encrypted connection. Nothing goes through a server run by the author, and nothing is sold, shared or used for anything else. The authorization stays on your device. It is kept with a fingerprint of your account identifier, so that two accounts are never mixed. In the online editor it lasts about one hour, and the browser also remembers the address of your Google account so it can suggest the same one next time; “Stop” erases all of this.</li>
