@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 40,
+  "versionName": "0.5.11",
+  "date": "2027-01-02",
+  "notes": "Nouveau : ton aidant appairé peut déverrouiller ce téléphone à distance en tapant son code ; une page cache les chiffres pendant ce temps.",
+  "notes_en": "New: your paired helper can unlock this phone remotely by typing its PIN; a page hides the digits meanwhile."
+ },
+ {
   "versionCode": 39,
   "versionName": "0.5.10",
   "date": "2027-01-02",
@@ -201,12 +208,5 @@
   "date": "2026-11-23",
   "notes": "Le lien « Ouvrir la fiche de l'appli » ouvre enfin la bonne page ; étapes « paramètres restreints » corrigées",
   "notes_en": "The “Open app info” link now opens the right page; “restricted settings” steps fixed"
- },
- {
-  "versionCode": 10,
-  "versionName": "0.3.3",
-  "date": "2026-11-22",
-  "notes": "Corrige le bas de l'écran coupé sur les téléphones à 3 boutons de navigation ; affichage plus compact sur petit écran.",
-  "notes_en": "Fixes the bottom of the screen being cut off on phones with 3-button navigation; more compact layout on small screens."
  }
 ]
