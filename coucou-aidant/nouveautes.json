@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 30,
+  "versionName": "0.5.11",
+  "date": "2027-01-02",
+  "notes": "Nouveau : « 🔓 Déverrouiller » un téléphone appairé, avec son code à chiffres (Coucou 0.5.11 sur le téléphone aidé).",
+  "notes_en": "New: “🔓 Unlock” a paired phone with its PIN (Coucou 0.5.11 on the helped phone)."
+ },
+ {
   "versionCode": 29,
   "versionName": "0.5.10",
   "date": "2027-01-02",
