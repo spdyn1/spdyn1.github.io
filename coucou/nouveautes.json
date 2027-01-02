@@ -1,5 +1,12 @@
 [
  {
+  "versionCode": 39,
+  "versionName": "0.5.10",
+  "date": "2027-01-02",
+  "notes": "Depuis un ordinateur, l'aidant peut taper directement dans les champs du téléphone avec son clavier, touche Entrée comprise.",
+  "notes_en": "From a computer, the helper can type straight into the phone's fields with their keyboard, including the Enter key."
+ },
+ {
   "versionCode": 38,
   "versionName": "0.5.9",
   "date": "2026-12-31",
@@ -201,12 +208,5 @@
   "date": "2026-11-22",
   "notes": "Corrige le bas de l'écran coupé sur les téléphones à 3 boutons de navigation ; affichage plus compact sur petit écran.",
   "notes_en": "Fixes the bottom of the screen being cut off on phones with 3-button navigation; more compact layout on small screens."
- },
- {
-  "versionCode": 9,
-  "versionName": "0.3.2",
-  "date": "2026-11-22",
-  "notes": "fr",
-  "notes_en": "en"
  }
 ]
